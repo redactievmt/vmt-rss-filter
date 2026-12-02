@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VMT gefilterd nieuws</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--muted:#6b6b6b;--line:#e4e4e4;--acc:#0b5cad;--hl:#fff3b0}
+@media (prefers-color-scheme: dark){:root{--bg:#191919;--fg:#eee;--muted:#9a9a9a;--line:#333;--acc:#6aa9ff;--hl:#5a4a00}}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--fg);padding:16px;max-width:760px}
+h1{font-size:18px;margin:0 0 4px}
+.sub{font-size:13px;color:var(--muted);margin-bottom:12px}
+input{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--fg);width:100%;margin-bottom:12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.card h2{font-size:15px;margin:0 0 4px;line-height:1.3}
+.card a{color:var(--acc);text-decoration:none}
+.card a:hover{text-decoration:underline}
+.card p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.meta{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font-size:12px;background:var(--hl);border-radius:999px;padding:0 8px;margin:4px 4px 0 0}
+</style>
+</head>
+<body>
+<h1>VMT gefilterd nieuws</h1>
+<div class="sub" id="sub">Laden…</div>
+<input type="text" id="q" placeholder="Zoek in dit overzicht…">
+<div id="out"></div>
+<div class="sub">
+  Abonneren in een feedreader: <a href="feed.xml">feed.xml</a>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let all = [];
+
+function render() {
+  const q = $('q').value.trim().toLowerCase();
+  const out = $('out');
+  out.textContent = '';
+  const hits = all.filter(it => !q || (it.title + ' ' + it.summary).toLowerCase().includes(q));
+  hits.forEach(it => {
+    const card = document.createElement('div');
+    card.className = 'card';
+
+    const h2 = document.createElement('h2');
+    const a = document.createElement('a');
+    a.textContent = it.title || '(zonder titel)';
+    if (/^https?:\/\//i.test(it.link)) { a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    h2.appendChild(a);
+    card.appendChild(h2);
+
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    meta.textContent = it.date ? new Date(it.date).toLocaleString('nl-NL', { dateStyle: 'medium', timeStyle: 'short' }) : '';
+    card.appendChild(meta);
+
+    if (it.matched && it.matched.length) {
+      const tags = document.createElement('div');
+      it.matched.slice(0, 5).forEach(t => {
+        const s = document.createElement('span');
+        s.className = 'tag';
+        s.textContent = t;
+        tags.appendChild(s);
+      });
+      card.appendChild(tags);
+    }
+    if (it.summary) {
+      const p = document.createElement('p');
+      p.textContent = it.summary;
+      card.appendChild(p);
+    }
+    out.appendChild(card);
+  });
+  if (!hits.length) {
+    const none = document.createElement('div');
+    none.className = 'meta';
+    none.textContent = 'Geen items gevonden.';
+    out.appendChild(none);
+  }
+}
+
+fetch('feed.json', { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(data => {
+    all = data.items || [];
+    $('sub').textContent = all.length + ' items · bijgewerkt ' +
+      new Date(data.generated).toLocaleString('nl-NL', { dateStyle: 'medium', timeStyle: 'short' });
+    render();
+  })
+  .catch(() => { $('sub').textContent = 'Kon feed.json niet laden.'; });
+
+$('q').addEventListener('input', render);
+</script>
+</body>
+</html>
