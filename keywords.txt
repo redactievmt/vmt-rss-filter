@@ -1,0 +1,19 @@
+# Zoekwoorden: een item wordt getoond als de titel of samenvatting één van deze bevat.
+# Hoofdletters maken niet uit. Regels die met een streepje beginnen sluiten items uit (in de titel).
+fabrikant
+productie
+voedselproductie
+product
+keten
+ingrediënt
+voedselveiligheid
+verpakking
+statiegeld
+wetgeving
+NVWA
+recall
+duurzaamheid
+inkoop
+technologie
+etikettering
+-sponsored
