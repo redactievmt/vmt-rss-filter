@@ -52,24 +52,10 @@ function render() {
 
     const meta = document.createElement('div');
     meta.className = 'meta';
-    meta.textContent = it.date ? new Date(it.date).toLocaleString('nl-NL', { dateStyle: 'medium', timeStyle: 'short' }) : '';
+    const when = it.date ? new Date(it.date).toLocaleString('nl-NL', { dateStyle: 'medium', timeStyle: 'short' }) : '';
+    const kws = (it.matched || []).join(', ');
+    meta.textContent = [when, kws].filter(Boolean).join(' · ');
     card.appendChild(meta);
-
-    if (it.matched && it.matched.length) {
-      const tags = document.createElement('div');
-      it.matched.slice(0, 5).forEach(t => {
-        const s = document.createElement('span');
-        s.className = 'tag';
-        s.textContent = t;
-        tags.appendChild(s);
-      });
-      card.appendChild(tags);
-    }
-    if (it.summary) {
-      const p = document.createElement('p');
-      p.textContent = it.summary;
-      card.appendChild(p);
-    }
     out.appendChild(card);
   });
   if (!hits.length) {
