@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-03T09:41:46.233734+00:00",
+  "generated": "2026-12-03T12:17:17.515779+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 11,
+  "count": 13,
   "items": [
+    {
+      "title": "De watercategorie is relevanter dan ooit",
+      "link": "https://www.distrifood.nl/202814/de-watercategorie-is-relevanter-dan-ooit",
+      "date": "2026-12-03T11:15:00+00:00",
+      "summary": "Met innovatie en duurzaamheid als pijlers bouwt Spadel succesvol aan de toekomst. De marktleider wil consumenten blijven inspireren om voor water te kiezen en werkt samen met retailers aan optimale beschikbaarheid.",
+      "matched": [
+        "duurzaamheid"
+      ]
+    },
     {
       "title": "Onderzoek: Dik kwart shoppers bij out-of-stock naar andere winkel",
       "link": "https://www.distrifood.nl/202801/onderzoek-dik-kwart-shoppers-bij-out-of-stock-naar-andere-winkel",
@@ -22,12 +31,21 @@
       ]
     },
     {
-      "title": "Fabrikanten verkopen meer kruidnoten en ander sinterklaassnoep",
-      "link": "https://www.distrifood.nl/202755/fabrikanten-verkopen-meer-kruidnoten-en-ander-sinterklaassnoep",
-      "date": "2026-12-02T07:53:00+00:00",
-      "summary": "Nederlanders kopen ook dit jaar weer massaal kruidnoten, chocoladeletters en ander sinterklaassnoepgoed. Producenten Bolletje en Van Delft melden dat de verkopen dit jaar tot nu toe minstens net zo hoog liggen als vorig jaar.",
+      "title": "Na doorstart: 2 Brüder brengt derde winkel onder formule",
+      "link": "https://www.distrifood.nl/202686/na-doorstart-2bruder-brengt-derde-winkel-onder-formule",
+      "date": "2026-11-27T13:04:21+00:00",
+      "summary": "Supermarktketen 2 Brüder beschikt sinds vandaag over drie supermarkten. Naast het vlaggenschip in het centrum van Venlo en de vestiging in Siebengewald, heeft het bedrijf een derde supermarkt aan de Herungerberg in Venlo.",
       "matched": [
-        "fabrikant"
+        "keten"
+      ]
+    },
+    {
+      "title": "🎧 Distrifood Podcast: Een merkwaardige prijzenslag",
+      "link": "https://www.distrifood.nl/202661/%f0%9f%8e%a7-distrifood-podcast-een-merkwaardige-prijzenslag",
+      "date": "2026-11-27T12:32:44+00:00",
+      "summary": "Een pak stroopwafels voor 28 cent, een pot aardbeienjam voor 45 cent, een pot pindakaas voor 79 cent en 650 milliliter mayonaise voor 45 cent. Supermarkten buitelen over elkaar heen met prijsverlagingen bij sommige budgetmerken. Dit leidt op het schap tot rare prijsverschillen tussen varianten van hetzelfde product. Waarom gaat het juist om deze producten? Welke gevaren schuilen er in deze race to",
+      "matched": [
+        "product"
       ]
     },
     {
