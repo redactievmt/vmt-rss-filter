@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-03T06:17:55.467998+00:00",
+  "generated": "2026-12-03T09:41:46.233734+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 10,
+  "count": 11,
   "items": [
+    {
+      "title": "Onderzoek: Dik kwart shoppers bij out-of-stock naar andere winkel",
+      "link": "https://www.distrifood.nl/202801/onderzoek-dik-kwart-shoppers-bij-out-of-stock-naar-andere-winkel",
+      "date": "2026-12-03T09:06:49+00:00",
+      "summary": "Als een product in de supermarkt niet op voorraad is, kiest 27 procent er meestal voor om naar een andere supermarkt te gaan. De reactie verschilt echter sterk afhankelijk van de samenstelling van het gezin.",
+      "matched": [
+        "product"
+      ]
+    },
     {
       "title": "Fabrikanten kort: Kersttruck Coca-Cola keert terug naar Nederland",
       "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
