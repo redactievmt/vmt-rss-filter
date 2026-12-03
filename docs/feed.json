@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-03T12:17:17.515779+00:00",
+  "generated": "2026-12-03T15:23:42.073061+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 13,
   "items": [
+    {
+      "title": "Spar-woordvoerder: 'Communicatie komt te vervallen door transitie'",
+      "link": "https://www.distrifood.nl/202826/spar-woordvoerder-communicatie-komt-te-vervallen-door-transitie",
+      "date": "2026-12-03T13:45:24+00:00",
+      "summary": "Spar schrapt de communicatieafdeling binnen de organisatie. Dat blijkt uit een LinkedIn-bericht van woordvoerder Simone Vermeer van de supermarktketen.",
+      "matched": [
+        "keten"
+      ]
+    },
     {
       "title": "De watercategorie is relevanter dan ooit",
       "link": "https://www.distrifood.nl/202814/de-watercategorie-is-relevanter-dan-ooit",
@@ -22,12 +31,12 @@
       ]
     },
     {
-      "title": "Fabrikanten kort: Kersttruck Coca-Cola keert terug naar Nederland",
-      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
-      "date": "2026-12-02T09:02:00+00:00",
-      "summary": "Na enkele jaren afwezigheid keert de kersttruck van Coca-Cola terug naar Nederland. De rode vrachtwagen met kerstversiering bezoekt van 6 tot en met 24 december 16 locaties.",
+      "title": "Supermarkt dichtstbij: AH leidt, maar Plus 'tactisch gelegen'",
+      "link": "https://www.distrifood.nl/202648/albert-heijn-voor-meeste-nederlanders-dichtst-bij-huis",
+      "date": "2026-11-27T13:44:54+00:00",
+      "summary": "Voor 27 procent van de Nederlanders is Albert Heijn de dichtstbijzijnde supermarktketen. Albert Heijn voert de lijst aan in acht van de twaalf provincies.",
       "matched": [
-        "fabrikant"
+        "keten"
       ]
     },
     {
@@ -109,15 +118,6 @@
       "summary": "Het Amerikaanse verzorgingsconcern Procter & Gamble mikt op $10 miljard aan productiviteitsbesparingen in de fiscale jaren 2027-2030.",
       "matched": [
         "product"
-      ]
-    },
-    {
-      "title": "Einde Boni-tijdperk: Hoogvliet neemt in Odijk laatste filiaal over",
-      "link": "https://www.distrifood.nl/202530/einde-boni-tijdperk-hoogvliet-neemt-in-odijk-laatste-filiaal-over",
-      "date": "2026-11-19T10:09:38+00:00",
-      "summary": "Hoogvliet neemt in Odijk een supermarkt van Boni over. Het gaat om de laatste winkel van de supermarktketen die is gefuseerd met Nettorama.",
-      "matched": [
-        "keten"
       ]
     }
   ]
