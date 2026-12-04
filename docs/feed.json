@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T07:13:49.877161+00:00",
+  "generated": "2026-12-04T09:04:10.103168+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 13,
+  "count": 11,
   "items": [
     {
       "title": "Spar-woordvoerder: 'Communicatie komt te vervallen door transitie'",
@@ -13,21 +13,21 @@
       ]
     },
     {
+      "title": "Onderzoek: Dik kwart shoppers bij out-of-stock naar andere winkel",
+      "link": "https://www.distrifood.nl/202801/onderzoek-dik-kwart-shoppers-bij-out-of-stock-naar-andere-winkel",
+      "date": "2026-12-03T12:06:00+00:00",
+      "summary": "Als een product in de supermarkt niet op voorraad is, kiest 27 procent er meestal voor om naar een andere supermarkt te gaan. De reactie verschilt echter sterk afhankelijk van de samenstelling van het gezin.",
+      "matched": [
+        "product"
+      ]
+    },
+    {
       "title": "De watercategorie is relevanter dan ooit",
       "link": "https://www.distrifood.nl/202814/de-watercategorie-is-relevanter-dan-ooit",
       "date": "2026-12-03T11:15:00+00:00",
       "summary": "Met innovatie en duurzaamheid als pijlers bouwt Spadel succesvol aan de toekomst. De marktleider wil consumenten blijven inspireren om voor water te kiezen en werkt samen met retailers aan optimale beschikbaarheid.",
       "matched": [
         "duurzaamheid"
-      ]
-    },
-    {
-      "title": "Onderzoek: Dik kwart shoppers bij out-of-stock naar andere winkel",
-      "link": "https://www.distrifood.nl/202801/onderzoek-dik-kwart-shoppers-bij-out-of-stock-naar-andere-winkel",
-      "date": "2026-12-03T09:06:49+00:00",
-      "summary": "Als een product in de supermarkt niet op voorraad is, kiest 27 procent er meestal voor om naar een andere supermarkt te gaan. De reactie verschilt echter sterk afhankelijk van de samenstelling van het gezin.",
-      "matched": [
-        "product"
       ]
     },
     {
@@ -98,24 +98,6 @@
       "link": "https://www.distrifood.nl/202588/ah-in-zee-met-chatgpt-eerste-retailer-met-app-op-ai-platform",
       "date": "2026-11-24T09:32:00+00:00",
       "summary": "Albert Heijn lanceert een app op AI-platform ChatGPT. Volgens Sjoerd Holleman, bij Albert Heijn onder meer verantwoordelijk voor product en AI, is Albert Heijn de eerste Nederlandse retailer die dit doet.",
-      "matched": [
-        "product"
-      ]
-    },
-    {
-      "title": "Colruyt test in Gent afhaalkluisjes voor boodschappen",
-      "link": "https://www.distrifood.nl/202540/colruyt-test-in-gent-afhaalkluisjes-voor-boodschappen",
-      "date": "2026-11-20T09:43:33+00:00",
-      "summary": "De Belgische supermarktketen Colruyt test voor het eerst afhaalkluisjes voor boodschappen.",
-      "matched": [
-        "keten"
-      ]
-    },
-    {
-      "title": "Procter & Gamble mikt op miljardenbesparing en hogere marges",
-      "link": "https://www.distrifood.nl/202536/procter-gamble-mikt-op-miljardenbesparing-en-hogere-marges",
-      "date": "2026-11-20T09:20:00+00:00",
-      "summary": "Het Amerikaanse verzorgingsconcern Procter & Gamble mikt op $10 miljard aan productiviteitsbesparingen in de fiscale jaren 2027-2030.",
       "matched": [
         "product"
       ]
