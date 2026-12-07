@@ -1,17 +1,8 @@
 {
-  "generated": "2026-12-07T09:27:25.015286+00:00",
+  "generated": "2026-12-07T11:10:21.809238+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 10,
   "items": [
-    {
-      "title": "Spar-woordvoerder: 'Communicatie komt te vervallen door transitie'",
-      "link": "https://www.distrifood.nl/202826/spar-woordvoerder-communicatie-komt-te-vervallen-door-transitie",
-      "date": "2026-12-03T13:45:24+00:00",
-      "summary": "Spar schrapt de communicatieafdeling binnen de organisatie. Dat blijkt uit een LinkedIn-bericht van woordvoerder Simone Vermeer van de supermarktketen.",
-      "matched": [
-        "keten"
-      ]
-    },
     {
       "title": "De watercategorie is relevanter dan ooit",
       "link": "https://www.distrifood.nl/202814/de-watercategorie-is-relevanter-dan-ooit",
@@ -19,6 +10,24 @@
       "summary": "Met innovatie en duurzaamheid als pijlers bouwt Spadel succesvol aan de toekomst. De marktleider wil consumenten blijven inspireren om voor water te kiezen en werkt samen met retailers aan optimale beschikbaarheid.",
       "matched": [
         "duurzaamheid"
+      ]
+    },
+    {
+      "title": "Fabrikanten kort: Kersttruck Coca-Cola keert terug naar Nederland",
+      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
+      "date": "2026-12-02T09:02:00+00:00",
+      "summary": "Na enkele jaren afwezigheid keert de kersttruck van Coca-Cola terug naar Nederland. De rode vrachtwagen met kerstversiering bezoekt van 6 tot en met 24 december 16 locaties.",
+      "matched": [
+        "fabrikant"
+      ]
+    },
+    {
+      "title": "Fabrikanten verkopen meer kruidnoten en ander sinterklaassnoep",
+      "link": "https://www.distrifood.nl/202755/fabrikanten-verkopen-meer-kruidnoten-en-ander-sinterklaassnoep",
+      "date": "2026-12-02T07:53:00+00:00",
+      "summary": "Nederlanders kopen ook dit jaar weer massaal kruidnoten, chocoladeletters en ander sinterklaassnoepgoed. Producenten Bolletje en Van Delft melden dat de verkopen dit jaar tot nu toe minstens net zo hoog liggen als vorig jaar.",
+      "matched": [
+        "fabrikant"
       ]
     },
     {
@@ -82,15 +91,6 @@
       "summary": "De Haarlemse bierbrouwer Jopen is bij de European Beer Star in de prijzen gevallen. Het Emmertje Blond, dat speciaal voor Crisp wordt gebrouwen, is uitgeroepen tot winnaar in de categorie bier met alternatieve granen.",
       "matched": [
         "fabrikant"
-      ]
-    },
-    {
-      "title": "AH in zee met ChatGPT: 'Eerste retailer met app op AI-platform'",
-      "link": "https://www.distrifood.nl/202588/ah-in-zee-met-chatgpt-eerste-retailer-met-app-op-ai-platform",
-      "date": "2026-11-24T09:32:00+00:00",
-      "summary": "Albert Heijn lanceert een app op AI-platform ChatGPT. Volgens Sjoerd Holleman, bij Albert Heijn onder meer verantwoordelijk voor product en AI, is Albert Heijn de eerste Nederlandse retailer die dit doet.",
-      "matched": [
-        "product"
       ]
     }
   ]
