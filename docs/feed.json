@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T09:01:27.125187+00:00",
+  "generated": "2026-12-08T10:06:37.740685+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "title": "De watercategorie is relevanter dan ooit",
@@ -73,15 +73,6 @@
       "summary": "Een supermarkt in Vriezenveen heeft een boete van €1665 ontvangen van de NVWA nadat een medewerker per ongeluk een 35-procentkortingssticker op vier flesjes bier plakte.",
       "matched": [
         "nvwa"
-      ]
-    },
-    {
-      "title": "Alle plastic drankflessen krijgen statiegeld, Verpact begint voorbereiding",
-      "link": "https://www.distrifood.nl/202603/alle-plastic-drankflessen-krijgen-statiegeld-verpact-begint-voorbereiding",
-      "date": "2026-11-25T09:28:00+00:00",
-      "summary": "Verpact begint komend jaar met de invoering van een statiegeldsysteem voor plastic sap- en zuivelflessen tot drie liter. De organisatie spreekt van 'een gefaseerde uitrol'.",
-      "matched": [
-        "statiegeld"
       ]
     }
   ]
