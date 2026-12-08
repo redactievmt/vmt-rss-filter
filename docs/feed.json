@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T13:13:31.956970+00:00",
+  "generated": "2026-12-08T14:59:29.458632+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 9,
   "items": [
@@ -20,6 +20,15 @@
       "matched": [
         "verpakking",
         "statiegeld"
+      ]
+    },
+    {
+      "title": "Onderzoek: Dik kwart shoppers bij out-of-stock naar andere winkel",
+      "link": "https://www.distrifood.nl/202801/onderzoek-dik-kwart-shoppers-bij-out-of-stock-naar-andere-winkel",
+      "date": "2026-12-03T12:06:00+00:00",
+      "summary": "Als een product in de supermarkt niet op voorraad is, kiest 27 procent er meestal voor om naar een andere supermarkt te gaan. De reactie verschilt echter sterk afhankelijk van de samenstelling van het gezin.",
+      "matched": [
+        "product"
       ]
     },
     {
@@ -72,15 +81,6 @@
       "link": "https://www.distrifood.nl/202661/%f0%9f%8e%a7-distrifood-podcast-een-merkwaardige-prijzenslag",
       "date": "2026-11-27T12:32:44+00:00",
       "summary": "Een pak stroopwafels voor 28 cent, een pot aardbeienjam voor 45 cent, een pot pindakaas voor 79 cent en 650 milliliter mayonaise voor 45 cent. Supermarkten buitelen over elkaar heen met prijsverlagingen bij sommige budgetmerken. Dit leidt op het schap tot rare prijsverschillen tussen varianten van hetzelfde product. Waarom gaat het juist om deze producten? Welke gevaren schuilen er in deze race to",
-      "matched": [
-        "product"
-      ]
-    },
-    {
-      "title": "Supers verkopen meer biologische producten, AH voert lijst aan",
-      "link": "https://www.distrifood.nl/202622/supers-verkopen-meer-biologische-producten-ah-voert-lijst-aan",
-      "date": "2026-11-26T09:33:00+00:00",
-      "summary": "De zes grootste Nederlandse supermarkten verkopen sinds 2023 steeds meer biologische producten. Dat blijkt uit de nieuwe Benchmark Bio van Questionmark. Albert Heijn heeft met 5,6 procent in 2025 het grootste omzetaandeel biologisch, terwijl Aldi de lijst afsluit.",
       "matched": [
         "product"
       ]
