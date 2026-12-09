@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-09T10:49:23.455052+00:00",
+  "generated": "2026-12-09T12:34:12.873861+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 11,
   "items": [
+    {
+      "title": "AH Jan Linders definitief dicht, Melick voortaan zonder super",
+      "link": "https://www.distrifood.nl/202971/ah-jan-linders-definitief-dicht-melick-voortaan-zonder-super",
+      "date": "2026-12-09T12:23:52+00:00",
+      "summary": "Het Limburgse dorp Melick heeft geen supermarkt meer. De Albert Heijn Jan Linders sloot eind november zijn deuren en er is geen zicht op de komst van een andere supermarktketen.",
+      "matched": [
+        "keten"
+      ]
+    },
     {
       "title": "Buitenland kort: Spar opent in Tadzjikistan, wil de grootste worden",
       "link": "https://www.distrifood.nl/202975/buitenland-kort-spar-opent-in-tadzjikistan-wil-de-grootste-worden",
@@ -92,15 +101,6 @@
       "summary": "Supermarktketen 2 Brüder beschikt sinds vandaag over drie supermarkten. Naast het vlaggenschip in het centrum van Venlo en de vestiging in Siebengewald, heeft het bedrijf een derde supermarkt aan de Herungerberg in Venlo.",
       "matched": [
         "keten"
-      ]
-    },
-    {
-      "title": "🎧 Distrifood Podcast: Een merkwaardige prijzenslag",
-      "link": "https://www.distrifood.nl/202661/%f0%9f%8e%a7-distrifood-podcast-een-merkwaardige-prijzenslag",
-      "date": "2026-11-27T12:32:44+00:00",
-      "summary": "Een pak stroopwafels voor 28 cent, een pot aardbeienjam voor 45 cent, een pot pindakaas voor 79 cent en 650 milliliter mayonaise voor 45 cent. Supermarkten buitelen over elkaar heen met prijsverlagingen bij sommige budgetmerken. Dit leidt op het schap tot rare prijsverschillen tussen varianten van hetzelfde product. Waarom gaat het juist om deze producten? Welke gevaren schuilen er in deze race to",
-      "matched": [
-        "product"
       ]
     }
   ]
