@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T06:40:00.622550+00:00",
+  "generated": "2026-12-09T09:04:20.327064+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "title": "Torenhoge promodruk helpt Stayers aan topjaar",
@@ -20,6 +20,15 @@
       "matched": [
         "verpakking",
         "statiegeld"
+      ]
+    },
+    {
+      "title": "Spar-woordvoerder: 'Communicatie komt te vervallen door transitie'",
+      "link": "https://www.distrifood.nl/202826/spar-woordvoerder-communicatie-komt-te-vervallen-door-transitie",
+      "date": "2026-12-03T13:45:24+00:00",
+      "summary": "Spar schrapt de communicatieafdeling binnen de organisatie. Dat blijkt uit een LinkedIn-bericht van woordvoerder Simone Vermeer van de supermarktketen.",
+      "matched": [
+        "keten"
       ]
     },
     {
