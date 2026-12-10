@@ -1,8 +1,27 @@
 {
-  "generated": "2026-12-10T07:51:52.257198+00:00",
+  "generated": "2026-12-10T10:00:37.352610+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 8,
+  "count": 10,
   "items": [
+    {
+      "title": "Hoogvliet rolt nieuw kassasysteem verder uit",
+      "link": "https://www.distrifood.nl/203011/hoogvliet-rolt-nieuw-kassasysteem-verder-uit",
+      "date": "2026-12-10T09:24:24+00:00",
+      "summary": "De pilot van Hoogvliet om het huidige kassasysteem te vervangen loopt succesvol. De keten heeft het doel om het nieuwe systeem in het eerste kwartaal van 2027 in alle filialen door te voeren.",
+      "matched": [
+        "keten"
+      ]
+    },
+    {
+      "title": "Nutri-Score noopt fabrikanten niet tot aanpassing producten",
+      "link": "https://www.distrifood.nl/203009/nutri-score-noopt-fabrikanten-niet-tot-aanpassing-producten",
+      "date": "2026-12-10T09:07:00+00:00",
+      "summary": "De invoering van de Nutri-Score in Nederland in 2024 leidt niet of nauwelijks tot verbetering van de receptuur van producten.",
+      "matched": [
+        "fabrikant",
+        "product"
+      ]
+    },
     {
       "title": "AH Jan Linders definitief dicht, Melick voortaan zonder super",
       "link": "https://www.distrifood.nl/202971/ah-jan-linders-definitief-dicht-melick-voortaan-zonder-super",
