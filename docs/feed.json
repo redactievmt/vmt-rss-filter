@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-10T11:40:48.188642+00:00",
+  "generated": "2026-12-10T13:41:34.101113+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 10,
+  "count": 7,
   "items": [
+    {
+      "title": "Fabrikanten kort: Nestlé bevestigt hack",
+      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
+      "date": "2026-12-10T11:46:56+00:00",
+      "summary": "Nestlé bevestigt dat het bedrijf is gehackt. Hierbij zijn bedrijfs- en consumentengegevens buit gemaakt.",
+      "matched": [
+        "fabrikant"
+      ]
+    },
     {
       "title": "Hoogvliet rolt nieuw kassasysteem verder uit",
       "link": "https://www.distrifood.nl/203011/hoogvliet-rolt-nieuw-kassasysteem-verder-uit",
@@ -20,24 +29,6 @@
       "matched": [
         "fabrikant",
         "product"
-      ]
-    },
-    {
-      "title": "AH Jan Linders definitief dicht, Melick voortaan zonder super",
-      "link": "https://www.distrifood.nl/202971/ah-jan-linders-definitief-dicht-melick-voortaan-zonder-super",
-      "date": "2026-12-09T12:23:52+00:00",
-      "summary": "Het Limburgse dorp Melick heeft geen supermarkt meer. De Albert Heijn Jan Linders sloot eind november zijn deuren en er is geen zicht op de komst van een andere supermarktketen.",
-      "matched": [
-        "keten"
-      ]
-    },
-    {
-      "title": "Buitenland kort: Spar opent in Tadzjikistan, wil de grootste worden",
-      "link": "https://www.distrifood.nl/202975/buitenland-kort-spar-opent-in-tadzjikistan-wil-de-grootste-worden",
-      "date": "2026-12-09T09:58:00+00:00",
-      "summary": "Spar heeft onlangs twee winkels geopend in Tadzjikistan en is erg ambitieus. 'Spar Tadzjikistan streeft ernaar de grootste supermarktketen van het land te worden.'",
-      "matched": [
-        "keten"
       ]
     },
     {
@@ -74,24 +65,6 @@
       "summary": "Met innovatie en duurzaamheid als pijlers bouwt Spadel succesvol aan de toekomst. De marktleider wil consumenten blijven inspireren om voor water te kiezen en werkt samen met retailers aan optimale beschikbaarheid.",
       "matched": [
         "duurzaamheid"
-      ]
-    },
-    {
-      "title": "Fabrikanten kort: Nestlé bevestigd hack, bedrijfs- en consumentengegevens gelekt",
-      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
-      "date": "2026-12-02T09:02:00+00:00",
-      "summary": "Nestlé bevestigd dat het bedrijf is gehackt.",
-      "matched": [
-        "fabrikant"
-      ]
-    },
-    {
-      "title": "Fabrikanten verkopen meer kruidnoten en ander sinterklaassnoep",
-      "link": "https://www.distrifood.nl/202755/fabrikanten-verkopen-meer-kruidnoten-en-ander-sinterklaassnoep",
-      "date": "2026-12-02T07:53:00+00:00",
-      "summary": "Nederlanders kopen ook dit jaar weer massaal kruidnoten, chocoladeletters en ander sinterklaassnoepgoed. Producenten Bolletje en Van Delft melden dat de verkopen dit jaar tot nu toe minstens net zo hoog liggen als vorig jaar.",
-      "matched": [
-        "fabrikant"
       ]
     }
   ]
