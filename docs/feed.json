@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-11T11:30:35.463870+00:00",
+  "generated": "2026-12-11T13:28:50.399510+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 8,
   "items": [
+    {
+      "title": "🎧 Distrifood Podcast: De piekende promodruk",
+      "link": "https://www.distrifood.nl/203060/%f0%9f%8e%a7-distrifood-podcast-de-piekende-promodruk",
+      "date": "2026-12-11T12:23:59+00:00",
+      "summary": "Het jaar 2024 was een topjaar voor nieuwe producten in de supermarkt. Maar wel tegen een prijs. De promodruk voor de top-20 succesvolste stayers bedroeg maar liefst 58,1 procent.",
+      "matched": [
+        "product"
+      ]
+    },
     {
       "title": "Diepvrieslevering Jumbo vertraagd door stroomstoring Raalte",
       "link": "https://www.distrifood.nl/203073/diepvrieslevering-jumbo-vertraagd-door-stroomstoring-raalte",
@@ -22,12 +31,12 @@
       ]
     },
     {
-      "title": "Fabrikanten kort: Nestlé bevestigt hack",
-      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
-      "date": "2026-12-10T11:46:56+00:00",
-      "summary": "Nestlé bevestigt dat het bedrijf is gehackt. Hierbij zijn bedrijfs- en consumentengegevens buit gemaakt.",
+      "title": "AH Jan Linders definitief dicht, Melick voortaan zonder super",
+      "link": "https://www.distrifood.nl/202971/ah-jan-linders-definitief-dicht-melick-voortaan-zonder-super",
+      "date": "2026-12-09T12:23:52+00:00",
+      "summary": "Het Limburgse dorp Melick heeft geen supermarkt meer. De Albert Heijn Jan Linders sloot eind november zijn deuren en er is geen zicht op de komst van een andere supermarktketen.",
       "matched": [
-        "fabrikant"
+        "keten"
       ]
     },
     {
@@ -56,15 +65,6 @@
       "summary": "Spar schrapt de communicatieafdeling binnen de organisatie. Dat blijkt uit een LinkedIn-bericht van woordvoerder Simone Vermeer van de supermarktketen.",
       "matched": [
         "keten"
-      ]
-    },
-    {
-      "title": "Onderzoek: Dik kwart shoppers bij out-of-stock naar andere winkel",
-      "link": "https://www.distrifood.nl/202801/onderzoek-dik-kwart-shoppers-bij-out-of-stock-naar-andere-winkel",
-      "date": "2026-12-03T12:06:00+00:00",
-      "summary": "Als een product in de supermarkt niet op voorraad is, kiest 27 procent er meestal voor om naar een andere supermarkt te gaan. De reactie verschilt echter sterk afhankelijk van de samenstelling van het gezin.",
-      "matched": [
-        "product"
       ]
     },
     {
