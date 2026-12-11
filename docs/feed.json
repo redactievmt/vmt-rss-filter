@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-11T05:34:36.809275+00:00",
+  "generated": "2026-12-11T07:42:58.555452+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 7,
+  "count": 9,
   "items": [
+    {
+      "title": "Kabinet zet grens voor suikertaks op 13 procent suiker",
+      "link": "https://www.distrifood.nl/203055/kabinet-zet-grens-voor-suikertaks-op-13-procent-suiker",
+      "date": "2026-12-11T07:36:01+00:00",
+      "summary": "Voorverpakte producten die meer dan 13 procent suiker bevatten, worden vanaf 2030 duurder.",
+      "matched": [
+        "product"
+      ]
+    },
     {
       "title": "Fabrikanten kort: Nestlé bevestigt hack",
       "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
@@ -38,6 +47,16 @@
       "summary": "A-merken winnen, ondersteund door een torenhoge promodruk, voor het eerst in jaren terrein terug op private label. Dat merkproducten de wind in de rug hebben, blijkt ook uit de jaarlijkse Stayers-lijst van onderzoeksbureau Circana. De topintroducties van twee jaar geleden zetten de hoogste omzet in de boeken in bijna tien jaar.",
       "matched": [
         "product"
+      ]
+    },
+    {
+      "title": "'Gerommel en gesjoemel' met innamepunten statiegeld",
+      "link": "https://www.distrifood.nl/202907/gerommel-en-gesjoemel-met-innamepunten-statiegeld",
+      "date": "2026-12-08T10:20:10+00:00",
+      "summary": "Bij honderden innamepunten waar klanten kosteloos statiegeldverpakkingen zouden moeten kunnen inleveren, kan dat helemaal niet. Zeker 650 locaties voldoen niet aan de wettelijke eisen, meldt EenVandaag na onderzoek.",
+      "matched": [
+        "verpakking",
+        "statiegeld"
       ]
     },
     {
