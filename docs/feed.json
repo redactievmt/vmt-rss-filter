@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-11T07:42:58.555452+00:00",
+  "generated": "2026-12-11T09:47:36.979259+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "title": "Kabinet zet grens voor suikertaks op 13 procent suiker",
       "link": "https://www.distrifood.nl/203055/kabinet-zet-grens-voor-suikertaks-op-13-procent-suiker",
-      "date": "2026-12-11T07:36:01+00:00",
+      "date": "2026-12-11T09:03:00+00:00",
       "summary": "Voorverpakte producten die meer dan 13 procent suiker bevatten, worden vanaf 2030 duurder.",
       "matched": [
         "product"
@@ -28,16 +28,6 @@
       "summary": "De pilot van Hoogvliet om het huidige kassasysteem te vervangen loopt succesvol. De keten heeft het doel om het nieuwe systeem in het eerste kwartaal van 2027 in alle filialen door te voeren.",
       "matched": [
         "keten"
-      ]
-    },
-    {
-      "title": "Nutri-Score noopt fabrikanten niet tot aanpassing producten",
-      "link": "https://www.distrifood.nl/203009/nutri-score-noopt-fabrikanten-niet-tot-aanpassing-producten",
-      "date": "2026-12-10T09:07:00+00:00",
-      "summary": "De invoering van de Nutri-Score in Nederland in 2024 leidt niet of nauwelijks tot verbetering van de receptuur van producten.",
-      "matched": [
-        "fabrikant",
-        "product"
       ]
     },
     {
