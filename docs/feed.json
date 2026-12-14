@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T10:50:36.725091+00:00",
+  "generated": "2026-12-14T12:38:52.561284+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 6,
+  "count": 8,
   "items": [
     {
       "title": "ILT eist €21 miljoen van Verpact om statiegeldloterij",
@@ -27,6 +27,25 @@
       "date": "2026-12-11T11:08:39+00:00",
       "summary": "Door een grote stroomstoring in Raalte loopt de levering van diepvriesproducten bij Jumbo mogelijk vertraging op.",
       "matched": [
+        "product"
+      ]
+    },
+    {
+      "title": "Hoogvliet rolt nieuw kassasysteem verder uit",
+      "link": "https://www.distrifood.nl/203011/hoogvliet-rolt-nieuw-kassasysteem-verder-uit",
+      "date": "2026-12-10T09:24:24+00:00",
+      "summary": "De pilot van Hoogvliet om het huidige kassasysteem te vervangen loopt succesvol. De keten heeft het doel om het nieuwe systeem in het eerste kwartaal van 2027 in alle filialen door te voeren.",
+      "matched": [
+        "keten"
+      ]
+    },
+    {
+      "title": "Nutri-Score noopt fabrikanten niet tot aanpassing producten",
+      "link": "https://www.distrifood.nl/203009/nutri-score-noopt-fabrikanten-niet-tot-aanpassing-producten",
+      "date": "2026-12-10T09:07:00+00:00",
+      "summary": "De invoering van de Nutri-Score in Nederland in 2024 leidt niet of nauwelijks tot verbetering van de receptuur van producten.",
+      "matched": [
+        "fabrikant",
         "product"
       ]
     },
