@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-14T08:12:47.276305+00:00",
+  "generated": "2026-12-14T10:50:36.725091+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 8,
+  "count": 6,
   "items": [
+    {
+      "title": "ILT eist €21 miljoen van Verpact om statiegeldloterij",
+      "link": "https://www.distrifood.nl/203090/ilt-eist-e21-miljoen-van-verpact-om-statiegeldloterij",
+      "date": "2026-12-14T09:52:56+00:00",
+      "summary": "De Inspectie Leefomgeving en Transport (ILT) eist €21 miljoen van Verpact vanwege getreuzel met het invoeren van de statiegeldloterij.",
+      "matched": [
+        "statiegeld"
+      ]
+    },
     {
       "title": "🎧 Distrifood Podcast: De piekende promodruk",
       "link": "https://www.distrifood.nl/203060/%f0%9f%8e%a7-distrifood-podcast-de-piekende-promodruk",
@@ -17,15 +26,6 @@
       "link": "https://www.distrifood.nl/203073/diepvrieslevering-jumbo-vertraagd-door-stroomstoring-raalte",
       "date": "2026-12-11T11:08:39+00:00",
       "summary": "Door een grote stroomstoring in Raalte loopt de levering van diepvriesproducten bij Jumbo mogelijk vertraging op.",
-      "matched": [
-        "product"
-      ]
-    },
-    {
-      "title": "Kabinet zet grens voor suikertaks op 13 procent suiker",
-      "link": "https://www.distrifood.nl/203055/kabinet-zet-grens-voor-suikertaks-op-13-procent-suiker",
-      "date": "2026-12-11T07:48:00+00:00",
-      "summary": "Voorverpakte producten die meer dan 13 procent suiker bevatten, worden vanaf 2030 duurder.",
       "matched": [
         "product"
       ]
@@ -56,24 +56,6 @@
       "matched": [
         "verpakking",
         "statiegeld"
-      ]
-    },
-    {
-      "title": "Spar-woordvoerder: 'Communicatie komt te vervallen door transitie'",
-      "link": "https://www.distrifood.nl/202826/spar-woordvoerder-communicatie-komt-te-vervallen-door-transitie",
-      "date": "2026-12-03T13:45:24+00:00",
-      "summary": "Spar schrapt de communicatieafdeling binnen de organisatie. Dat blijkt uit een LinkedIn-bericht van woordvoerder Simone Vermeer van de supermarktketen.",
-      "matched": [
-        "keten"
-      ]
-    },
-    {
-      "title": "De watercategorie is relevanter dan ooit",
-      "link": "https://www.distrifood.nl/202814/de-watercategorie-is-relevanter-dan-ooit",
-      "date": "2026-12-03T11:15:00+00:00",
-      "summary": "Met innovatie en duurzaamheid als pijlers bouwt Spadel succesvol aan de toekomst. De marktleider wil consumenten blijven inspireren om voor water te kiezen en werkt samen met retailers aan optimale beschikbaarheid.",
-      "matched": [
-        "duurzaamheid"
       ]
     }
   ]
