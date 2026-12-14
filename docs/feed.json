@@ -1,8 +1,18 @@
 {
-  "generated": "2026-12-14T12:38:52.561284+00:00",
+  "generated": "2026-12-14T14:54:09.228984+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 8,
+  "count": 9,
   "items": [
+    {
+      "title": "😊 Check-out: Studenten rollen statiegeldtas uit naar acht supermarkten",
+      "link": "https://www.distrifood.nl/195194/%f0%9f%98%8a-check-out-hoogvliet-biedt-spullen-voor-noodpakket-aan",
+      "date": "2026-12-14T14:12:07+00:00",
+      "summary": "Twee studenten hebben een statiegeldtas op de markt gebracht. Het product is inmiddels bij acht supers verkrijgbaar.",
+      "matched": [
+        "product",
+        "statiegeld"
+      ]
+    },
     {
       "title": "ILT eist €21 miljoen van Verpact om statiegeldloterij",
       "link": "https://www.distrifood.nl/203090/ilt-eist-e21-miljoen-van-verpact-om-statiegeldloterij",
@@ -22,12 +32,12 @@
       ]
     },
     {
-      "title": "Diepvrieslevering Jumbo vertraagd door stroomstoring Raalte",
-      "link": "https://www.distrifood.nl/203073/diepvrieslevering-jumbo-vertraagd-door-stroomstoring-raalte",
-      "date": "2026-12-11T11:08:39+00:00",
-      "summary": "Door een grote stroomstoring in Raalte loopt de levering van diepvriesproducten bij Jumbo mogelijk vertraging op.",
+      "title": "Fabrikanten kort: Nestlé bevestigt hack",
+      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
+      "date": "2026-12-10T11:46:56+00:00",
+      "summary": "Nestlé bevestigt dat het bedrijf is gehackt. Hierbij zijn bedrijfs- en consumentengegevens buit gemaakt.",
       "matched": [
-        "product"
+        "fabrikant"
       ]
     },
     {
