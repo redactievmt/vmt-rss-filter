@@ -188,14 +188,17 @@ def main(cfg_path):
     links = Links()
     links.feed(get(listing).decode("utf-8", "replace"))
 
-    candidates, seen = [], set()
+    # Eén artikel kan meerdere links hebben (kop en "Lees meer"); neem de
+    # eerste gevonden datum en het langste label.
+    found = {}
     for href, label, after in links.links:
         url = urljoin(listing, href).split("#")[0]
-        if url in seen or not pattern.search(urlparse(url).path):
+        if not pattern.search(urlparse(url).path):
             continue
-        seen.add(url)
-        candidates.append((url, label, find_date(f"{label} {' '.join(after)}")))
-    candidates = candidates[:max_items]
+        date = find_date(f"{label} {' '.join(after)}")
+        prev_label, prev_date = found.get(url, ("", None))
+        found[url] = (max(label, prev_label, key=len), prev_date or date)
+    candidates = [(url, label, date) for url, (label, date) in found.items()][:max_items]
 
     entries = []
     for url, label, listing_date in candidates:
