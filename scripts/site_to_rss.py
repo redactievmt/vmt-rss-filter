@@ -13,6 +13,12 @@ Config (JSON):
   keywords      optioneel: alleen artikelen met één van deze woorden in titel
                 of beschrijving
   exclude       optioneel: artikelen met één van deze woorden in de titel vallen af
+  title_suffix  optioneel: achtervoegsel dat van de titel wordt afgehaald
+                (bijv. " - FNLI")
+
+Datum: eerst de metatag van de artikelpagina; anders de datum (bijv.
+"11 december 2026") die op het overzicht direct na de titel staat; anders
+een datum in de tekst van de artikelpagina.
 
 Per artikel wordt de pagina geopend om titel, beschrijving en datum te lezen
 (Open Graph-tags, <title> en <time>). Respecteert robots.txt en wacht een
@@ -37,26 +43,50 @@ UA = "vmt-site-to-rss/1.0 (+https://github.com/redactievmt/vmt-rss-filter)"
 _robots = {}
 
 
+MONTHS = {m: i for i, m in enumerate(
+    ["januari", "februari", "maart", "april", "mei", "juni", "juli",
+     "augustus", "september", "oktober", "november", "december"], start=1)}
+DATE_RE = re.compile(
+    r"(\d{1,2})\s+(" + "|".join(MONTHS) + r")\s+(\d{4})", re.IGNORECASE)
+
+
+def find_date(text):
+    """Eerste datum in de vorm '11 december 2026' uit een tekst."""
+    m = DATE_RE.search(text or "")
+    if not m:
+        return None
+    return datetime(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1)),
+                    tzinfo=timezone.utc)
+
+
 class Links(HTMLParser):
+    """Verzamelt links met hun label, en de tekst die direct na de link staat
+    (daar staat op veel overzichtspagina's de datum)."""
+
     def __init__(self):
         super().__init__()
-        self.links = []
+        self.links = []          # [href, label, tekst_na_link]
         self._href = None
         self._text = []
+        self._after = None
 
     def handle_starttag(self, tag, attrs):
         if tag == "a":
             self._href = dict(attrs).get("href")
             self._text = []
+            self._after = None
 
     def handle_data(self, data):
         if self._href is not None:
             self._text.append(data)
+        elif self._after is not None and len(self._after) < 300:
+            self._after.append(data)
 
     def handle_endtag(self, tag):
         if tag == "a" and self._href is not None:
             label = re.sub(r"\s+", " ", " ".join(self._text)).strip()
-            self.links.append((self._href, label))
+            self._after = []
+            self.links.append([self._href, label, self._after])
             self._href = None
 
 
@@ -129,13 +159,16 @@ def clean(value):
     return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
 
-def article(url, label):
+def article(url, label, listing_date, title_suffix):
+    raw = get(url).decode("utf-8", "replace")
     parser = Meta()
-    parser.feed(get(url).decode("utf-8", "replace"))
+    parser.feed(raw)
     m = parser.meta
-    title = clean(m.get("og:title")) or clean(parser.title) or label
+    strip = lambda t: t[: -len(title_suffix)] if title_suffix and t.endswith(title_suffix) else t
+    title = strip(clean(m.get("og:title")) or clean(parser.title) or label)
     summary = clean(m.get("og:description") or m.get("description") or "")
-    date = parse_date(m.get("article:published_time") or m.get("time") or m.get("date"))
+    date = (parse_date(m.get("article:published_time") or m.get("time") or m.get("date"))
+            or listing_date or find_date(clean(raw)))
     return title, summary, date
 
 
@@ -146,29 +179,30 @@ def main(cfg_path):
     keywords = [k.lower() for k in cfg.get("keywords", [])]
     excludes = [x.lower() for x in cfg.get("exclude", [])]
     max_items = cfg.get("max_items", 30)
+    title_suffix = cfg.get("title_suffix", "")
 
     links = Links()
     links.feed(get(listing).decode("utf-8", "replace"))
 
     candidates, seen = [], set()
-    for href, label in links.links:
+    for href, label, after in links.links:
         url = urljoin(listing, href).split("#")[0]
         if url in seen or not pattern.search(urlparse(url).path):
             continue
         seen.add(url)
-        candidates.append((url, label))
+        candidates.append((url, label, find_date(f"{label} {' '.join(after)}")))
     candidates = candidates[:max_items]
 
     entries = []
-    for url, label in candidates:
+    for url, label, listing_date in candidates:
         if not allowed(url):
             print(f"Overgeslagen (robots.txt): {url}")
             continue
         try:
-            title, summary, date = article(url, label)
+            title, summary, date = article(url, label, listing_date, title_suffix)
         except Exception as exc:
             print(f"Pagina niet gelezen ({exc}): {url}")
-            title, summary, date = label, "", None
+            title, summary, date = label, "", listing_date
         time.sleep(1)
 
         if any(x in title.lower() for x in excludes):
