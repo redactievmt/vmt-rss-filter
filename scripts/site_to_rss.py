@@ -15,6 +15,8 @@ Config (JSON):
   exclude       optioneel: artikelen met één van deze woorden in de titel vallen af
   title_suffix  optioneel: achtervoegsel dat van de titel wordt afgehaald
                 (bijv. " - FNLI")
+  date_position optioneel: "after" (standaard, datum staat onder de kop) of
+                "before" (datum staat boven de kop)
 
 Datum: eerst de metatag van de artikelpagina; anders de datum (bijv.
 "11 december 2026") die op het overzicht direct na de titel staat; anders
@@ -54,13 +56,28 @@ for _i, _names in enumerate([
 DATE_RE = re.compile(r"(\d{1,2})\s+([a-zA-Z]+)\.?\s+(\d{4})")
 
 
-def find_date(text):
-    """Eerste datum in de vorm '11 december 2026' of '02 dec. 2026' uit een tekst."""
+def find_dates(text):
+    """Alle datums in de vorm '11 december 2026' of '02 dec. 2026' uit een tekst."""
+    out = []
     for m in DATE_RE.finditer(text or ""):
         month = MONTHS.get(m.group(2).lower())
         if month:
-            return datetime(int(m.group(3)), month, int(m.group(1)), tzinfo=timezone.utc)
-    return None
+            out.append(datetime(int(m.group(3)), month, int(m.group(1)), tzinfo=timezone.utc))
+    return out
+
+
+def find_date(text):
+    dates = find_dates(text)
+    return dates[0] if dates else None
+
+
+def date_near(before, after, position):
+    """Datum bij een link. position='before': de datum staat boven de kop;
+    position='after': de datum staat na de kop (standaard)."""
+    if position == "before":
+        dates = find_dates(before)
+        return dates[-1] if dates else None
+    return find_date(after)
 
 
 class Links(HTMLParser):
@@ -69,28 +86,34 @@ class Links(HTMLParser):
 
     def __init__(self):
         super().__init__()
-        self.links = []          # [href, label, tekst_na_link]
+        self.links = []          # [href, label, tekst_voor_link, tekst_na_link]
         self._href = None
         self._text = []
+        self._gap = []           # tekst buiten links, sinds de vorige link
+        self._before = ""
         self._after = None
 
     def handle_starttag(self, tag, attrs):
         if tag == "a":
             self._href = dict(attrs).get("href")
             self._text = []
+            self._before = "".join(self._gap)[-300:]
+            self._gap = []
             self._after = None
 
     def handle_data(self, data):
         if self._href is not None:
             self._text.append(data)
-        elif self._after is not None and len(self._after) < 300:
+            return
+        self._gap.append(data)
+        if self._after is not None and len(self._after) < 300:
             self._after.append(data)
 
     def handle_endtag(self, tag):
         if tag == "a" and self._href is not None:
             label = re.sub(r"\s+", " ", " ".join(self._text)).strip()
             self._after = []
-            self.links.append([self._href, label, self._after])
+            self.links.append([self._href, label, self._before, self._after])
             self._href = None
 
 
@@ -184,6 +207,7 @@ def main(cfg_path):
     excludes = [x.lower() for x in cfg.get("exclude", [])]
     max_items = cfg.get("max_items", 30)
     title_suffix = cfg.get("title_suffix", "")
+    date_position = cfg.get("date_position", "after")
 
     links = Links()
     links.feed(get(listing).decode("utf-8", "replace"))
@@ -191,11 +215,11 @@ def main(cfg_path):
     # Eén artikel kan meerdere links hebben (kop en "Lees meer"); neem de
     # eerste gevonden datum en het langste label.
     found = {}
-    for href, label, after in links.links:
+    for href, label, before, after in links.links:
         url = urljoin(listing, href).split("#")[0]
         if not pattern.search(urlparse(url).path):
             continue
-        date = find_date(f"{label} {' '.join(after)}")
+        date = date_near(before, " ".join(after), date_position)
         prev_label, prev_date = found.get(url, ("", None))
         found[url] = (max(label, prev_label, key=len), prev_date or date)
     candidates = [(url, label, date) for url, (label, date) in found.items()][:max_items]
