@@ -1,0 +1,8 @@
+{
+  "name": "nbc",
+  "listing_url": "https://www.nbc.nl/nieuws/",
+  "link_pattern": "^/nieuws/[a-z0-9-]+/$",
+  "title": "NBC nieuws",
+  "title_suffix": " | NBC",
+  "max_items": 30
+}

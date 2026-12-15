@@ -43,20 +43,24 @@ UA = "vmt-site-to-rss/1.0 (+https://github.com/redactievmt/vmt-rss-filter)"
 _robots = {}
 
 
-MONTHS = {m: i for i, m in enumerate(
-    ["januari", "februari", "maart", "april", "mei", "juni", "juli",
-     "augustus", "september", "oktober", "november", "december"], start=1)}
-DATE_RE = re.compile(
-    r"(\d{1,2})\s+(" + "|".join(MONTHS) + r")\s+(\d{4})", re.IGNORECASE)
+MONTHS = {}
+for _i, _names in enumerate([
+        ["januari", "jan"], ["februari", "feb"], ["maart", "mrt"], ["april", "apr"],
+        ["mei"], ["juni", "jun"], ["juli", "jul"], ["augustus", "aug"],
+        ["september", "sep", "sept"], ["oktober", "okt"], ["november", "nov"],
+        ["december", "dec"]], start=1):
+    for _name in _names:
+        MONTHS[_name] = _i
+DATE_RE = re.compile(r"(\d{1,2})\s+([a-zA-Z]+)\.?\s+(\d{4})")
 
 
 def find_date(text):
-    """Eerste datum in de vorm '11 december 2026' uit een tekst."""
-    m = DATE_RE.search(text or "")
-    if not m:
-        return None
-    return datetime(int(m.group(3)), MONTHS[m.group(2).lower()], int(m.group(1)),
-                    tzinfo=timezone.utc)
+    """Eerste datum in de vorm '11 december 2026' of '02 dec. 2026' uit een tekst."""
+    for m in DATE_RE.finditer(text or ""):
+        month = MONTHS.get(m.group(2).lower())
+        if month:
+            return datetime(int(m.group(3)), month, int(m.group(1)), tzinfo=timezone.utc)
+    return None
 
 
 class Links(HTMLParser):
