@@ -17,6 +17,7 @@ Config (JSON):
                 (bijv. " - FNLI")
   date_position optioneel: "after" (standaard, datum staat onder de kop) of
                 "before" (datum staat boven de kop)
+  summary       optioneel: false laat de beschrijving weg (alleen kop en datum)
 
 Datum: eerst de metatag van de artikelpagina; anders de datum (bijv.
 "11 december 2026") die op het overzicht direct na de titel staat; anders
@@ -219,6 +220,7 @@ def main(cfg_path):
     max_items = cfg.get("max_items", 30)
     title_suffix = cfg.get("title_suffix", "")
     date_position = cfg.get("date_position", "after")
+    with_summary = cfg.get("summary", True)
 
     links = Links()
     links.feed(get(listing).decode("utf-8", "replace"))
@@ -257,7 +259,7 @@ def main(cfg_path):
             "title": title or "(zonder titel)",
             "link": url,
             "date": date,
-            "summary": summary[:400],
+            "summary": summary[:400] if with_summary else "",
             "matched": matched,
         })
 

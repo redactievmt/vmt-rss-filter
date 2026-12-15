@@ -1,0 +1,8 @@
+{
+  "name": "foodholland",
+  "listing_url": "https://www.foodholland.nl/nieuws/",
+  "link_pattern": "^/nieuws/[a-z0-9-]+/?$",
+  "title": "Food Holland nieuws",
+  "max_items": 30,
+  "summary": false
+}
