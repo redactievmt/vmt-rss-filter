@@ -56,14 +56,25 @@ for _i, _names in enumerate([
 DATE_RE = re.compile(r"(\d{1,2})\s+([a-zA-Z]+)\.?\s+(\d{4})")
 
 
+NUM_DATE_RE = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4})")  # 02-12-2026
+
+
 def find_dates(text):
-    """Alle datums in de vorm '11 december 2026' of '02 dec. 2026' uit een tekst."""
-    out = []
+    """Alle datums in de vorm '11 december 2026', '02 dec. 2026' of '02-12-2026'
+    uit een tekst, in volgorde van voorkomen."""
+    found = []
     for m in DATE_RE.finditer(text or ""):
         month = MONTHS.get(m.group(2).lower())
         if month:
-            out.append(datetime(int(m.group(3)), month, int(m.group(1)), tzinfo=timezone.utc))
-    return out
+            found.append((m.start(), datetime(int(m.group(3)), month, int(m.group(1)),
+                                              tzinfo=timezone.utc)))
+    for m in NUM_DATE_RE.finditer(text or ""):
+        try:
+            found.append((m.start(), datetime(int(m.group(3)), int(m.group(2)),
+                                              int(m.group(1)), tzinfo=timezone.utc)))
+        except ValueError:
+            continue
+    return [dt for _, dt in sorted(found, key=lambda x: x[0])]
 
 
 def find_date(text):

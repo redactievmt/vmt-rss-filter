@@ -1,0 +1,8 @@
+{
+  "name": "foodwatch",
+  "listing_url": "https://www.foodwatch.org/nl/onze-campagne-themas/onze-campagnes/foodwatch-nieuws",
+  "link_pattern": "^/nl/current-nieuws/[a-z0-9-]+$",
+  "title": "foodwatch nieuws",
+  "title_suffix": " | Foodwatch",
+  "max_items": 30
+}
