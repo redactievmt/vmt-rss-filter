@@ -1,0 +1,8 @@
+{
+  "name": "nbov",
+  "listing_url": "https://www.nbov.nl/actueel/",
+  "link_pattern": "^/actueel/[a-z0-9-]+/$",
+  "title": "NBOV actueel",
+  "title_suffix": " - NBOV",
+  "max_items": 30
+}
