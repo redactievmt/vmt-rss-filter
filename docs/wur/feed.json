@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-16T14:48:56.034258+00:00",
+  "generated": "2026-12-16T15:39:45.157704+00:00",
   "source": "https://www.wur.nl/nl/nieuws-achtergronden/nieuws",
   "count": 9,
   "items": [
+    {
+      "title": "Twee meter DNA in één celkern: hoe is dat ooit ontstaan?",
+      "link": "https://www.wur.nl/nl/nieuws/twee-meter-dna-een-celkern-hoe-dat-ooit-ontstaan",
+      "date": "2026-12-16T12:00:00+00:00",
+      "summary": "Met een NWO-subsidie van 3 miljoen euro gaan twee Wageningse microbiologen onderzoeken wanneer en hoe de organisatie van ons DNA is ontstaan en geëvolueerd met behulp van Asgard-archaea.",
+      "matched": []
+    },
     {
       "title": "Beleggers uit rijke landen dragen bij aan biodiversiteitsverlies elders",
       "link": "https://www.wur.nl/nl/nieuws/beleggers-uit-rijke-landen-dragen-bij-aan-biodiversiteitsverlies-elders",
@@ -32,17 +39,17 @@
       "matched": []
     },
     {
-      "title": "Van water in de Amazone tot het ontstaan van immuunsystemen: 5 wetenschappers winnen ERC Consolidator Grant",
-      "link": "https://www.wur.nl/nl/nieuws/van-water-de-amazone-tot-het-ontstaan-van-immuunsystemen-5-wetenschappers-winnen-erc-consolidator",
-      "date": "2026-12-10T12:00:00+00:00",
-      "summary": "Vijf wetenschappers van Wageningen University & Research ontvangen dit jaar een ERC Consolidator Grant.",
-      "matched": []
-    },
-    {
       "title": "Wat betekenen waterkrachtcentrales voor vissen in de Amazone?",
       "link": "https://www.wur.nl/nl/nieuws/wat-betekenen-waterkrachtcentrales-voor-vissen-de-amazone",
       "date": "2026-12-10T12:00:00+00:00",
       "summary": "Met een ERC Consolidator Grant van twee miljoen euro gaat Peter van der Sleen van Wageningen University & Research onderzoek doen naar vissen in tropische rivieren.",
+      "matched": []
+    },
+    {
+      "title": "Van water in de Amazone tot het ontstaan van immuunsystemen: 5 wetenschappers winnen ERC Consolidator Grant",
+      "link": "https://www.wur.nl/nl/nieuws/van-water-de-amazone-tot-het-ontstaan-van-immuunsystemen-5-wetenschappers-winnen-erc-consolidator",
+      "date": "2026-12-10T12:00:00+00:00",
+      "summary": "Vijf wetenschappers van Wageningen University & Research ontvangen dit jaar een ERC Consolidator Grant.",
       "matched": []
     },
     {
@@ -57,13 +64,6 @@
       "link": "https://www.wur.nl/nl/nieuws/vroege-vogels-zingen-voor-de-liefde-ook-buiten-hun-vaste-relatie",
       "date": "2026-12-08T12:00:00+00:00",
       "summary": "Het ochtendconcert van vogels klinkt prachtig, maar achter al dat gezang schuilt mogelijk een geheim liefdesleven. Onderzoek onder 78 zangvogelsoorten laat zien dat mannetjes bij soorten waar buitenechtelijke paringen vaker voorkomen, gemiddeld 30 tot 40 minuten eerder beginnen met zingen. De resultaten zijn gepubliceerd in Ecology Letters.",
-      "matched": []
-    },
-    {
-      "title": "Natuuropgave groot, vooral voor stikstofgevoelige natuur",
-      "link": "https://www.wur.nl/nl/nieuws/natuuropgave-groot-vooral-voor-stikstofgevoelige-natuur",
-      "date": "2026-12-07T12:00:00+00:00",
-      "summary": "Onderzoek van WUR en Sovon toont dat de doelen voor stikstofgevoelige natuur niet worden gehaald. Natuurherstel vraagt meer dan alleen stikstofreductie.",
       "matched": []
     }
   ]
