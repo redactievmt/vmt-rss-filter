@@ -57,7 +57,11 @@ for _i, _names in enumerate([
 DATE_RE = re.compile(r"(\d{1,2})\s+([a-zA-Z]+)\.?\s+(\d{4})")
 
 
-NUM_DATE_RE = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4})")  # 02-12-2026
+NUM_DATE_RE = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})\b")  # 02-12-2026 of 02-12-26
+
+
+def _year(y):
+    return int(y) + 2000 if len(y) == 2 else int(y)
 
 
 def find_dates(text):
@@ -71,7 +75,7 @@ def find_dates(text):
                                               tzinfo=timezone.utc)))
     for m in NUM_DATE_RE.finditer(text or ""):
         try:
-            found.append((m.start(), datetime(int(m.group(3)), int(m.group(2)),
+            found.append((m.start(), datetime(_year(m.group(3)), int(m.group(2)),
                                               int(m.group(1)), tzinfo=timezone.utc)))
         except ValueError:
             continue

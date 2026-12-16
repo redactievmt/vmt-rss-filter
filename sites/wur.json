@@ -1,0 +1,8 @@
+{
+  "name": "wur",
+  "listing_url": "https://www.wur.nl/nl/nieuws-achtergronden/nieuws",
+  "link_pattern": "^/nl/nieuws/[a-z0-9-]+$",
+  "title": "WUR nieuws",
+  "title_suffix": " | WUR",
+  "max_items": 30
+}
