@@ -1,8 +1,35 @@
 {
-  "generated": "2026-12-16T07:55:11.177374+00:00",
+  "generated": "2026-12-16T08:52:36.984580+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 6,
+  "count": 9,
   "items": [
+    {
+      "title": "Zo scoren de landelijke formules in Kerstrapport 2026",
+      "link": "https://www.distrifood.nl/203028/zo-scoren-de-landelijke-formules-in-kerstrapport-2026",
+      "date": "2026-12-16T08:07:29+00:00",
+      "summary": "Dirk wint het YouGov Kerstrapport 2026 bij de landelijke formules, gevolgd door Plus en Lidl op de tweede en derde plaats. Alle achtergronden van het rapport bij de landelijke ketens op een rijtje.",
+      "matched": [
+        "keten"
+      ]
+    },
+    {
+      "title": "Dirk/Nettorama winnen Kerstrapport; Plus klimt, podium Hoogvliet",
+      "link": "https://www.distrifood.nl/203025/dirk-nettorama-winnen-kerstrapport-plus-klimt-podium-hoogvliet",
+      "date": "2026-12-16T07:56:04+00:00",
+      "summary": "Dirk en Nettorama zijn in het Kerstrapport van YouGov opnieuw de nummers één. Het verschil met de concurrentie is echter een stuk groter. Bij de landelijke ketens rukt Plus op naar de tweede plaats, terwijl bij de regionale formules Hoogvliet het podium betreedt.",
+      "matched": [
+        "keten"
+      ]
+    },
+    {
+      "title": "Kabinet zet grens voor suikertaks op 13 procent suiker",
+      "link": "https://www.distrifood.nl/203055/kabinet-zet-grens-voor-suikertaks-op-13-procent-suiker",
+      "date": "2026-12-11T07:48:00+00:00",
+      "summary": "Voorverpakte producten die meer dan 13 procent suiker bevatten, worden vanaf 2030 duurder.",
+      "matched": [
+        "product"
+      ]
+    },
     {
       "title": "Fabrikanten kort: Nestlé bevestigt hack",
       "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
