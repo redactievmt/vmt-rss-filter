@@ -58,6 +58,7 @@ DATE_RE = re.compile(r"(\d{1,2})\s+([a-zA-Z]+)\.?\s+(\d{4})")
 
 
 NUM_DATE_RE = re.compile(r"(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})\b")  # 02-12-2026 of 02-12-26
+SLASH_DATE_RE = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4})\b")  # 16/12/2026
 
 
 def _year(y):
@@ -73,6 +74,12 @@ def find_dates(text):
         if month:
             found.append((m.start(), datetime(int(m.group(3)), month, int(m.group(1)),
                                               tzinfo=timezone.utc)))
+    for m in SLASH_DATE_RE.finditer(text or ""):  # 16/12/2026
+        try:
+            found.append((m.start(), datetime(int(m.group(3)), int(m.group(2)),
+                                              int(m.group(1)), tzinfo=timezone.utc)))
+        except ValueError:
+            continue
     for m in NUM_DATE_RE.finditer(text or ""):
         try:
             found.append((m.start(), datetime(_year(m.group(3)), int(m.group(2)),
@@ -236,7 +243,7 @@ def main(cfg_path):
         url = urljoin(listing, href).split("#")[0]
         if not pattern.search(urlparse(url).path):
             continue
-        date = date_near(before, " ".join(after), date_position)
+        date = date_near(before, f"{label} {' '.join(after)}", date_position)
         prev_label, prev_date = found.get(url, ("", None))
         found[url] = (max(label, prev_label, key=len), prev_date or date)
     candidates = [(url, label, date) for url, (label, date) in found.items()][:max_items]
