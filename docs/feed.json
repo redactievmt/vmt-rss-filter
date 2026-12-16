@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16T15:38:04.504124+00:00",
+  "generated": "2026-12-16T16:34:45.888862+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "title": "Fabrikanten kort: Kraft Heinz centraliseert leiding",
@@ -28,6 +28,15 @@
       "summary": "De schappen met luchtverfrissers zijn voor veel shoppers niet de makkelijkste meters. De vele soorten oplossingen en navullingen maken de categorie complex, terwijl de consument wel graag de keuze uit veel geuren heeft. Het jubilerende Glade introduceert met het platform Glade One een slim antwoord: meer eenvoud én meer keuze.",
       "matched": [
         "product"
+      ]
+    },
+    {
+      "title": "FNV sleept uitzendbureau Albert Heijn-dc's voor rechter",
+      "link": "https://www.distrifood.nl/203203/fnv-sleept-ah-voor-rechter-om-wegstrepen-uren-na-cyberaanval",
+      "date": "2026-12-16T08:03:00+00:00",
+      "summary": "UPDATE - Vakbond FNV start een rechtszaak tegen uitzendbureau Otto over uren die niet zouden zijn uitbetaald aan medewerkers van Albert Heijn-dc's. Dit als gevolg van de recente cyberaanval op de supermarktketen.",
+      "matched": [
+        "keten"
       ]
     },
     {
