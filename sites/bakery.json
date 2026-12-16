@@ -1,0 +1,8 @@
+{
+  "name": "bakery",
+  "listing_url": "https://bakery.pmg.be/nl/zoeken?type=news",
+  "link_pattern": "^/nl/dossier/[A-Za-z0-9_]+$",
+  "title": "Bakery nieuws",
+  "title_suffix": " | Bakery",
+  "max_items": 30
+}
