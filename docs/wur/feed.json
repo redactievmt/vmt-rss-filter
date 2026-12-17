@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-17T07:59:05.861675+00:00",
+  "generated": "2026-12-17T08:50:55.841284+00:00",
   "source": "https://www.wur.nl/nl/nieuws-achtergronden/nieuws",
   "count": 9,
   "items": [
+    {
+      "title": "Nederlandse bodem in beeld: van koolstofvoorraad tot bodemleven",
+      "link": "https://www.wur.nl/nl/nieuws/nederlandse-bodem-beeld-van-koolstofvoorraad-tot-bodemleven",
+      "date": "2026-12-17T12:00:00+00:00",
+      "summary": "De resultaten van het project CC-NL, waarbij op ruim 1.700 locaties in Nederland bodemkenmerken zijn gemeten, geven nieuwe inzichten in de koolstofvoorraad en kwaliteit van de Nederlandse bodem.",
+      "matched": []
+    },
     {
       "title": "Twee meter DNA in één celkern: hoe is dat ooit ontstaan?",
       "link": "https://www.wur.nl/nl/nieuws/twee-meter-dna-een-celkern-hoe-dat-ooit-ontstaan",
@@ -57,13 +64,6 @@
       "link": "https://www.wur.nl/nl/nieuws/wur-wil-groen-water-uit-de-schaduw-halen-op-vn-watertop",
       "date": "2026-12-08T12:00:00+00:00",
       "summary": "WUR wil het belang van groen water tijdens de VN-Waterconferentie in Abu Dhabi onder de aandacht brengen en op de internationale agenda zetten.",
-      "matched": []
-    },
-    {
-      "title": "Vroege vogels zingen voor de liefde, ook buiten hun vaste relatie",
-      "link": "https://www.wur.nl/nl/nieuws/vroege-vogels-zingen-voor-de-liefde-ook-buiten-hun-vaste-relatie",
-      "date": "2026-12-08T12:00:00+00:00",
-      "summary": "Het ochtendconcert van vogels klinkt prachtig, maar achter al dat gezang schuilt mogelijk een geheim liefdesleven. Onderzoek onder 78 zangvogelsoorten laat zien dat mannetjes bij soorten waar buitenechtelijke paringen vaker voorkomen, gemiddeld 30 tot 40 minuten eerder beginnen met zingen. De resultaten zijn gepubliceerd in Ecology Letters.",
       "matched": []
     }
   ]
