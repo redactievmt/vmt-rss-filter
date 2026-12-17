@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-17T15:38:46.345411+00:00",
+  "generated": "2026-12-17T16:39:14.796942+00:00",
   "source": "https://bakery.pmg.be/nl/zoeken?type=news",
   "count": 20,
   "items": [
+    {
+      "title": "Miet Delmotte wordt eerste vrouw aan het roer van PepsiCo Benelux",
+      "link": "https://bakery.pmg.be/nl/dossier/CMGbe0023S76_00",
+      "date": "2026-12-17T16:39:55+00:00",
+      "summary": "Miet Delmotte wordt de eerste vrouwelijke algemeen directeur van PepsiCo Benelux. Sinds 2023 leidt ze de activiteiten in België en Luxemburg.",
+      "matched": []
+    },
     {
       "title": "Pizza en crousty domineren besteljaar 2026 bij Takeaway.com",
       "link": "https://bakery.pmg.be/nl/dossier/CMGbe0023S66_00",
@@ -134,13 +141,6 @@
       "link": "https://bakery.pmg.be/nl/dossier/CMGbe0022S12_00",
       "date": "2026-12-01T13:09:22+00:00",
       "summary": "Leonidas boekt voor vijfde jaar op rij recordomzet: €137 miljoen, ondanks de verhuizing naar Nivelles. De nieuwe fabriek biedt ruimte voor groei en nieuwe chocoladevarianten.",
-      "matched": []
-    },
-    {
-      "title": "Foodmaker heropent op de Meir met gezond buffet en Duvel van het vat",
-      "link": "https://bakery.pmg.be/nl/dossier/CMGbe0021S78_00",
-      "date": "2026-11-30T14:48:10+00:00",
-      "summary": "Het vernieuwde café serveert gerechten uit het Farm Buffet, met verse ingrediënten van eigen biovelden. Opvallend extraatje: als enige plek in Antwerpen tapt het Duvel van het vat.",
       "matched": []
     }
   ]
