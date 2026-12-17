@@ -1,0 +1,8 @@
+{
+  "name": "bakingeurope",
+  "listing_url": "https://www.bakingeurope.com/latest-news",
+  "link_pattern": "^/news/[a-z0-9-]+$",
+  "title": "Baking Europe nieuws",
+  "title_suffix": " | Baking Europe",
+  "max_items": 30
+}
