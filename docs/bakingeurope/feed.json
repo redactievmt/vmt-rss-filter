@@ -1,8 +1,29 @@
 {
-  "generated": "2026-12-17T10:44:24.595750+00:00",
+  "generated": "2026-12-17T10:50:31.950933+00:00",
   "source": "https://www.bakingeurope.com/latest-news",
   "count": 8,
   "items": [
+    {
+      "title": "Fischer Brot invests €20m to expand Kaiser roll production at Linz-Pichling site",
+      "link": "https://www.bakingeurope.com/news/fischer-brot-invests-20m-to-expand-kaiser-roll-production-at-linz-pichling-site",
+      "date": "2026-12-17T09:37:40.682000+00:00",
+      "summary": "Austrian industrial bakery Fischer Brot has announced a €20 million investment into a new production facility for Kaiser roll cubes and breadcrumbs at its Linz-Pichling site.",
+      "matched": []
+    },
+    {
+      "title": "Baking Europe: 2026 in review",
+      "link": "https://www.bakingeurope.com/news/baking-europe-2026-in-review",
+      "date": "2026-12-17T09:37:02.389000+00:00",
+      "summary": "Baking Europe reviews 2026, from faba beans and food defence to packaging rules and ingredient markets, drawing on four editions and our annual BEIM report.",
+      "matched": []
+    },
+    {
+      "title": "Biscuiterie Agenaise secures €200,000 for new Astaffort factory",
+      "link": "https://www.bakingeurope.com/news/biscuiterie-agenaise-secures-200-000-for-new-astaffort-factory",
+      "date": "2026-12-16T11:55:29.130000+00:00",
+      "summary": "Biscuiterie Agenaise has secured €200,000 from Nouvelle-Aquitaine to modernise equipment as the French unleavened bread and biscuit producer moves production to Astaffort.",
+      "matched": []
+    },
     {
       "title": "FDF and BRC publish updated guidance on evidence needed for 'free-from' allergen claims",
       "link": "https://www.bakingeurope.com/news/fdf-and-brc-publish-updated-guidance-on-evidence-needed-for-free-from-allergen-claims",
@@ -36,27 +57,6 @@
       "link": "https://www.bakingeurope.com/news/harrys-installs-heat-recovery-and-heat-pump-at-montierchaume-bakery-to-cut-gas-use",
       "date": "2026-12-11T10:52:04.599000+00:00",
       "summary": "Harrys is adding heat recovery and a heat pump at its Montierchaume bakery in France, aiming to cut gas use and emissions by 20 to 25%.",
-      "matched": []
-    },
-    {
-      "title": "Europastry invests $10m in Cristallino production at New York plant",
-      "link": "https://www.bakingeurope.com/news/europastry-invests-10m-in-cristallino-production-at-new-york-plant",
-      "date": "2026-12-10T12:18:24.784000+00:00",
-      "summary": "Europastry is investing $10m in Cristallino production at its Ronkonkoma plant in New York, as it expands capacity in the US, its second-largest market.",
-      "matched": []
-    },
-    {
-      "title": "Barilla invests €31.1 million in new Baiocchi line at Castiglione delle Stiviere",
-      "link": "https://www.bakingeurope.com/news/barilla-invests-31-1-million-in-new-baiocchi-line-at-castiglione-delle-stiviere",
-      "date": "2026-12-10T11:46:02.113000+00:00",
-      "summary": "Barilla is investing €31.1 million in a twelfth production line and packaging line for Mulino Bianco Baiocchi at its Castiglione delle Stiviere bakery, starting May 2027.",
-      "matched": []
-    },
-    {
-      "title": "EDGE Industrial Technologies acquires Hansaloy in commercial baking blade expansion",
-      "link": "https://www.bakingeurope.com/news/edge-industrial-technologies-acquires-hansaloy-in-commercial-baking-blade-expansion",
-      "date": "2026-12-08T10:52:46.853000+00:00",
-      "summary": "EDGE Industrial Technologies has acquired Hansaloy, an Iowa-based manufacturer of precision band-style slicing blades for the commercial baking industry, expanding its US manufacturing footprint.",
       "matched": []
     }
   ]
