@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-17T10:49:36.272962+00:00",
+  "generated": "2026-12-17T11:34:06.714178+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 12,
   "items": [
+    {
+      "title": "Statiegeld-app al twee weken offline door hack Intersolve",
+      "link": "https://www.distrifood.nl/203578/statiegeld-app-al-twee-weken-offline-door-hack-intersolve",
+      "date": "2026-12-17T11:32:06+00:00",
+      "summary": "De Statiegeld-app is sinds 3 december offline als gevolg van de hack bij Intersolve, zo bevestigt Verpact.",
+      "matched": [
+        "statiegeld"
+      ]
+    },
     {
       "title": "Buitenland kort: Sainsbury's geraakt door cyberaanval",
       "link": "https://www.distrifood.nl/202975/buitenland-kort-spar-opent-in-tadzjikistan-wil-de-grootste-worden",
@@ -101,15 +110,6 @@
       "summary": "Het Limburgse dorp Melick heeft geen supermarkt meer. De Albert Heijn Jan Linders sloot eind november zijn deuren en er is geen zicht op de komst van een andere supermarktketen.",
       "matched": [
         "keten"
-      ]
-    },
-    {
-      "title": "Torenhoge promodruk helpt Stayers aan topjaar",
-      "link": "https://www.distrifood.nl/202916/torenhoge-promodruk-helpt-stayers-aan-topjaar",
-      "date": "2026-12-08T12:30:00+00:00",
-      "summary": "A-merken winnen, ondersteund door een torenhoge promodruk, voor het eerst in jaren terrein terug op private label. Dat merkproducten de wind in de rug hebben, blijkt ook uit de jaarlijkse Stayers-lijst van onderzoeksbureau Circana. De topintroducties van twee jaar geleden zetten de hoogste omzet in de boeken in bijna tien jaar.",
-      "matched": [
-        "product"
       ]
     }
   ]
