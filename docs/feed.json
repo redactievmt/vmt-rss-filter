@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-18T05:38:58.790041+00:00",
+  "generated": "2026-12-18T06:50:41.032334+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 12,
   "items": [
+    {
+      "title": "Marjolein Verkerk, hoofd corporate communicatie & mvo, verlaat Jumbo",
+      "link": "https://www.distrifood.nl/203640/marjolein-verkerk-hoofd-corporate-communicatie-mvo-verlaat-jumbo",
+      "date": "2026-12-18T06:37:00+00:00",
+      "summary": "Marjolein Verkerk verlaat Jumbo. De afgelopen drie jaar was ze hoofd corporate communicatie & maatschappelijk verantwoord ondernemen (mvo). Ze stapt over naar Thorizon, een nucleair technologiebedrijf.",
+      "matched": [
+        "technologie"
+      ]
+    },
     {
       "title": "Amazing Oriental laat medewerkers opdraaien voor kassaverschillen",
       "link": "https://www.distrifood.nl/203573/amazing-oriental-laat-medewerkers-opdraaien-voor-kassaverschillen",
@@ -101,15 +110,6 @@
       "matched": [
         "fabrikant",
         "product"
-      ]
-    },
-    {
-      "title": "AH Jan Linders definitief dicht, Melick voortaan zonder super",
-      "link": "https://www.distrifood.nl/202971/ah-jan-linders-definitief-dicht-melick-voortaan-zonder-super",
-      "date": "2026-12-09T12:23:52+00:00",
-      "summary": "Het Limburgse dorp Melick heeft geen supermarkt meer. De Albert Heijn Jan Linders sloot eind november zijn deuren en er is geen zicht op de komst van een andere supermarktketen.",
-      "matched": [
-        "keten"
       ]
     }
   ]
