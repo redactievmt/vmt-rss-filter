@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:35:49.123205+00:00",
+  "generated": "2026-12-18T12:45:28.676171+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 11,
   "items": [
@@ -31,24 +31,6 @@
       ]
     },
     {
-      "title": "Amazing Oriental laat medewerkers opdraaien voor kassaverschillen",
-      "link": "https://www.distrifood.nl/203573/amazing-oriental-laat-medewerkers-opdraaien-voor-kassaverschillen",
-      "date": "2026-12-17T12:50:20+00:00",
-      "summary": "Supermarktketen Amazing Oriental laat medewerkers opdraaien voor negatieve kassaverschillen. Dat blijkt uit onderzoek van BNR. De radiozender sprak met 12 (oud-)medewerkers van de Aziatische supermarktketen.",
-      "matched": [
-        "keten"
-      ]
-    },
-    {
-      "title": "Statiegeld-app al twee weken offline door hack Intersolve",
-      "link": "https://www.distrifood.nl/203578/statiegeld-app-al-twee-weken-offline-door-hack-intersolve",
-      "date": "2026-12-17T11:32:06+00:00",
-      "summary": "De Statiegeld-app is sinds 3 december offline als gevolg van de hack bij Intersolve, zo bevestigt Verpact.",
-      "matched": [
-        "statiegeld"
-      ]
-    },
-    {
       "title": "Zo scoren de landelijke formules in Kerstrapport 2026",
       "link": "https://www.distrifood.nl/203028/zo-scoren-de-landelijke-formules-in-kerstrapport-2026",
       "date": "2026-12-16T09:07:00+00:00",
@@ -64,6 +46,24 @@
       "summary": "De schappen met luchtverfrissers zijn voor veel shoppers niet de makkelijkste meters. De vele soorten oplossingen en navullingen maken de categorie complex, terwijl de consument wel graag de keuze uit veel geuren heeft. Het jubilerende Glade introduceert met het platform Glade One een slim antwoord: meer eenvoud én meer keuze.",
       "matched": [
         "product"
+      ]
+    },
+    {
+      "title": "FNV sleept uitzendbureau Albert Heijn-dc's voor rechter",
+      "link": "https://www.distrifood.nl/203203/fnv-sleept-ah-voor-rechter-om-wegstrepen-uren-na-cyberaanval",
+      "date": "2026-12-16T08:03:00+00:00",
+      "summary": "UPDATE - Vakbond FNV start een rechtszaak tegen uitzendbureau Otto over uren die niet zouden zijn uitbetaald aan medewerkers die via Otto werkzaam zijn in Albert Heijn-dc's. Dit als gevolg van de recente cyberaanval op de supermarktketen.",
+      "matched": [
+        "keten"
+      ]
+    },
+    {
+      "title": "Dirk/Nettorama winnen Kerstrapport; Plus klimt, podium Hoogvliet",
+      "link": "https://www.distrifood.nl/203025/dirk-nettorama-winnen-kerstrapport-plus-klimt-podium-hoogvliet",
+      "date": "2026-12-16T07:56:04+00:00",
+      "summary": "Dirk en Nettorama zijn in het Kerstrapport van YouGov opnieuw de nummers één. Het verschil met de concurrentie is echter een stuk groter. Bij de landelijke ketens rukt Plus op naar de tweede plaats, terwijl bij de regionale formules Hoogvliet het podium betreedt.",
+      "matched": [
+        "keten"
       ]
     },
     {
