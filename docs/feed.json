@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T05:55:33.719124+00:00",
+  "generated": "2026-12-21T07:13:59.556859+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "title": "Britse kerstgroenten voor 1 penny: Lidl, Aldi en Morrisons breken record",
@@ -19,6 +19,15 @@
       "summary": "De Statiegeld-app is weer in de lucht. De applicatie was twee weken offline als gevolg van de hack bij Intersolve.",
       "matched": [
         "statiegeld"
+      ]
+    },
+    {
+      "title": "Fabrikanten kort: Kraft Heinz centraliseert leiding",
+      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
+      "date": "2026-12-16T10:07:00+00:00",
+      "summary": "Kraft Heinz heeft ceo Steve Cahillane ook benoemd tot voorzitter van de raad van bestuur.",
+      "matched": [
+        "fabrikant"
       ]
     },
     {
