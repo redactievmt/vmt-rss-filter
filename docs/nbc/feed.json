@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-21T07:16:20.498521+00:00",
+  "generated": "2026-12-21T08:58:22.350737+00:00",
   "source": "https://www.nbc.nl/nieuws/",
   "count": 10,
   "items": [
+    {
+      "title": "De beste oliebollen per provincie 2026",
+      "link": "https://www.nbc.nl/nieuws/de-beste-oliebollen-per-provincie-2026/",
+      "date": "2026-12-18T00:00:00+00:00",
+      "summary": "",
+      "matched": []
+    },
     {
       "title": "Acrylamide wetgeving: wel aanscherping, geen wettelijke limiet",
       "link": "https://www.nbc.nl/nieuws/acrylamide-wetgeving-wel-aanscherping-geen-wettelijke-limiet/",
@@ -63,13 +70,6 @@
       "title": "HR-bijeenkomst: modern werkgeverschap",
       "link": "https://www.nbc.nl/nieuws/hr-bijeenkomst-modern-werkgeverschap/",
       "date": "2026-09-07T00:00:00+00:00",
-      "summary": "",
-      "matched": []
-    },
-    {
-      "title": "Strengere Europese regels voor acrylamide in aantocht",
-      "link": "https://www.nbc.nl/nieuws/strengere-europese-regels-voor-acrylamide-in-aantocht/",
-      "date": "2026-08-17T00:00:00+00:00",
       "summary": "",
       "matched": []
     }
