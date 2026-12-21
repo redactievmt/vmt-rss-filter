@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-21T15:48:13.626239+00:00",
+  "generated": "2026-12-21T16:46:03.314533+00:00",
   "source": "https://www.foodwatch.org/nl/onze-campagne-themas/onze-campagnes/foodwatch-nieuws",
   "count": 8,
   "items": [
+    {
+      "title": "Jouw zorgpremie omhoog? De rekening is niet eerlijk verdeeld.",
+      "link": "https://www.foodwatch.org/nl/current-nieuws/ook-acm-adviseert-supermarkten-stop-met-bulkaanbiedingen-1",
+      "date": "2026-12-21T00:00:00+00:00",
+      "summary": "De zorgpremie stijgt opnieuw, terwijl junkfoodgiganten miljarden verdienen. Foodwatch vindt dat zij moeten meebetalen aan de schade die ze veroorzaken.",
+      "matched": []
+    },
     {
       "title": "Foodwatch vraagt opheldering van het kabinet over PFAS in voedsel",
       "link": "https://www.foodwatch.org/nl/current-nieuws/foodwatch-vraagt-opheldering-van-het-kabinet-over-pfas-in-voedsel",
@@ -50,13 +57,6 @@
       "link": "https://www.foodwatch.org/nl/current-nieuws/wereldkinderdag-foodwatch-vraagt-aandacht-voor-falende-bescherming-kinderen",
       "date": "2026-11-20T00:00:00+00:00",
       "summary": "Foodwatch roept politiek Den Haag én Brussel op tot een verbod op kindermarketing voor junkfood. Vandaag is Internationale Dag van de Rechten van het Kind.",
-      "matched": []
-    },
-    {
-      "title": "PFAS-normen voedsel bieden schijnveiligheid",
-      "link": "https://www.foodwatch.org/nl/current-nieuws/pfas-normen-voedsel-bieden-schijnveiligheid",
-      "date": "2026-11-19T00:00:00+00:00",
-      "summary": "Bij het vaststellen voor de Europese grenswaarden voor PFAS in voedingsmiddelen moet onze gezondheid opboksen tegen commerciële belangen. Het resultaat is schijnveiligheid van ons voedsel.",
       "matched": []
     }
   ]
