@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:44:37.080927+00:00",
+  "generated": "2026-12-21T12:55:24.536502+00:00",
   "source": "https://bakery.pmg.be/nl/zoeken?type=news",
   "count": 20,
   "items": [
@@ -22,6 +22,13 @@
       "link": "https://bakery.pmg.be/nl/dossier/CMGbe0022S79_00",
       "date": "2026-12-16T16:27:48+00:00",
       "summary": "Sinds 11 december serveert Hawaiian bij Kinepolis Antwerpen verse, gezonde bowls, ideaal voor of na de film. De eerste 100 klanten krijgen bij de opening een bowl van het huis.",
+      "matched": []
+    },
+    {
+      "title": "EEN NIEUWE SMAAK BEGINT BIJ DE FERMENTATIE",
+      "link": "https://bakery.pmg.be/nl/dossier/ECCbe2648S02_00",
+      "date": "2026-12-16T11:21:29+00:00",
+      "summary": "Hoeveel smaak zit er écht in een cacaoboon? Om dat te ontdekken, gingen we terug naar het begin: het openen van de cacaovrucht en de start van de fermentatie.",
       "matched": []
     },
     {
@@ -134,13 +141,6 @@
       "link": "https://bakery.pmg.be/nl/dossier/CMGbe0022S11_00",
       "date": "2026-12-01T13:21:35+00:00",
       "summary": "Wit, bruin of volkorenbrood? Een infographic helpt bakkers hun klanten te informeren over het vezelgehalte en de voedingswaarde van brood.",
-      "matched": []
-    },
-    {
-      "title": "Leonidas boekt vijfde omzetrecord op rij, ondanks fabrieksverhuis",
-      "link": "https://bakery.pmg.be/nl/dossier/CMGbe0022S12_00",
-      "date": "2026-12-01T13:09:22+00:00",
-      "summary": "Leonidas boekt voor vijfde jaar op rij recordomzet: €137 miljoen, ondanks de verhuizing naar Nivelles. De nieuwe fabriek biedt ruimte voor groei en nieuwe chocoladevarianten.",
       "matched": []
     }
   ]
