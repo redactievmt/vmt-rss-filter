@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T08:49:58.772627+00:00",
+  "generated": "2026-12-22T09:47:23.641337+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "title": "Fabrikanten kort: Bod op Imperial Brands loopt verder op",
@@ -19,6 +19,15 @@
       "summary": "Medewerkers van het AH-dc in Geldermalsen weten ruim twee maanden na de aankondiging nog altijd niet of de zondagavonddienst verdwijnt. Volgens hen kan het ze honderden euro's schelen, maar laat de supermarktketen weinig van zich horen. 'Je wordt behandeld als een cijfer in plaats van als een mens.'",
       "matched": [
         "keten"
+      ]
+    },
+    {
+      "title": "Statiegeld-app al twee weken offline door hack Intersolve",
+      "link": "https://www.distrifood.nl/203578/statiegeld-app-al-twee-weken-offline-door-hack-intersolve",
+      "date": "2026-12-17T11:32:06+00:00",
+      "summary": "De Statiegeld-app is sinds 3 december offline als gevolg van de hack bij Intersolve, zo bevestigt Verpact.",
+      "matched": [
+        "statiegeld"
       ]
     },
     {
