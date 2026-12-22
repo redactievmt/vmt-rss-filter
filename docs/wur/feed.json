@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-22T07:00:05.301686+00:00",
+  "generated": "2026-12-22T08:03:51.532800+00:00",
   "source": "https://www.wur.nl/nl/nieuws-achtergronden/nieuws",
   "count": 9,
   "items": [
+    {
+      "title": "Van wolf tot voedselprijzen en stijgende zeespiegel: Dit zijn de beste verhalen van 2026",
+      "link": "https://www.wur.nl/nl/nieuws/van-wolf-tot-voedselprijzen-en-stijgende-zeespiegel-dit-zijn-de-beste-verhalen-van-2026",
+      "date": "2026-12-22T12:00:00+00:00",
+      "summary": "Wat zijn de meest gelezen nieuws- en achtergrondverhalen van WUR in 2026, en welke video werd het best bekeken? In dit overzicht zetten we ze op een rij.",
+      "matched": []
+    },
     {
       "title": "Waarom de schaal van ontbossing in de Amazone effect heeft op de regenval",
       "link": "https://www.wur.nl/nl/nieuws/waarom-de-schaal-van-ontbossing-de-amazone-effect-heeft-op-de-regenval",
       "date": "2026-12-21T12:00:00+00:00",
       "summary": "Internationaal onderzoek met WUR laat zien hoe de schaal en mate van ontbossing in de Amazone de regenval en regionale waterbeschikbaarheid beïnvloeden.",
-      "matched": []
-    },
-    {
-      "title": "2026 niet zo'n best jaar voor veel boeren en tuinders: inkomen daalt flink",
-      "link": "https://www.wur.nl/nl/nieuws/inkomensraming",
-      "date": "2026-12-17T12:00:00+00:00",
-      "summary": "De inkomens van veel Nederlandse boeren en tuinders zijn fors gedaald in 2026. Alleen de glasgroente-, akkerbouw- en geitenbedrijven verdienden beter dit jaar.",
       "matched": []
     },
     {
@@ -25,10 +25,10 @@
       "matched": []
     },
     {
-      "title": "Beleggers uit rijke landen dragen bij aan biodiversiteitsverlies elders",
-      "link": "https://www.wur.nl/nl/nieuws/beleggers-uit-rijke-landen-dragen-bij-aan-biodiversiteitsverlies-elders",
-      "date": "2026-12-16T12:00:00+00:00",
-      "summary": "De wereldeconomie is afhankelijk van gezonde ecosystemen. Toch hebben beleggers grote financiële belangen in bedrijven die bijdragen aan biodiversiteitsverlies.",
+      "title": "2026 niet zo'n best jaar voor veel boeren en tuinders: inkomen daalt flink",
+      "link": "https://www.wur.nl/nl/nieuws/inkomensraming",
+      "date": "2026-12-17T12:00:00+00:00",
+      "summary": "De inkomens van veel Nederlandse boeren en tuinders zijn fors gedaald in 2026. Alleen de glasgroente-, akkerbouw- en geitenbedrijven verdienden beter dit jaar.",
       "matched": []
     },
     {
@@ -36,6 +36,13 @@
       "link": "https://www.wur.nl/nl/nieuws/twee-meter-dna-een-celkern-hoe-dat-ooit-ontstaan",
       "date": "2026-12-16T12:00:00+00:00",
       "summary": "Met een NWO-subsidie van 3 miljoen euro gaan twee Wageningse microbiologen onderzoeken wanneer en hoe de organisatie van ons DNA is ontstaan en geëvolueerd met behulp van Asgard-archaea.",
+      "matched": []
+    },
+    {
+      "title": "Beleggers uit rijke landen dragen bij aan biodiversiteitsverlies elders",
+      "link": "https://www.wur.nl/nl/nieuws/beleggers-uit-rijke-landen-dragen-bij-aan-biodiversiteitsverlies-elders",
+      "date": "2026-12-16T12:00:00+00:00",
+      "summary": "De wereldeconomie is afhankelijk van gezonde ecosystemen. Toch hebben beleggers grote financiële belangen in bedrijven die bijdragen aan biodiversiteitsverlies.",
       "matched": []
     },
     {
@@ -57,13 +64,6 @@
       "link": "https://www.wur.nl/nl/nieuws/gedragsverandering-niet-de-intentie-maar-de-ervaring-telt",
       "date": "2026-12-11T12:00:00+00:00",
       "summary": "Gedragsverandering is alleen kansrijk als mensen dat nieuwe gedrag proberen en ook nog eens als aantrekkelijk ervaren. Dit stelt gedragswetenschapper Harm Veling.",
-      "matched": []
-    },
-    {
-      "title": "Van water in de Amazone tot het ontstaan van immuunsystemen: 5 wetenschappers winnen ERC Consolidator Grant",
-      "link": "https://www.wur.nl/nl/nieuws/van-water-de-amazone-tot-het-ontstaan-van-immuunsystemen-5-wetenschappers-winnen-erc-consolidator",
-      "date": "2026-12-10T12:00:00+00:00",
-      "summary": "Vijf wetenschappers van Wageningen University & Research ontvangen dit jaar een ERC Consolidator Grant.",
       "matched": []
     }
   ]
