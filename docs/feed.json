@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-23T12:51:08.228470+00:00",
+  "generated": "2026-12-23T13:55:51.833559+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 11,
+  "count": 9,
   "items": [
     {
       "title": "Fabrikanten kort: Calvé waarschuwt voor ongeschikte pindakaas",
@@ -31,6 +31,15 @@
       ]
     },
     {
+      "title": "Marjolein Verkerk, hoofd corporate communicatie & mvo, verlaat Jumbo",
+      "link": "https://www.distrifood.nl/203640/marjolein-verkerk-hoofd-corporate-communicatie-mvo-verlaat-jumbo",
+      "date": "2026-12-18T06:37:00+00:00",
+      "summary": "Marjolein Verkerk verlaat Jumbo. De afgelopen drie jaar was ze hoofd corporate communicatie & maatschappelijk verantwoord ondernemen (mvo). Ze stapt over naar Thorizon, een nucleair technologiebedrijf.",
+      "matched": [
+        "technologie"
+      ]
+    },
+    {
       "title": "Amazing Oriental laat medewerkers opdraaien voor kassaverschillen",
       "link": "https://www.distrifood.nl/203573/amazing-oriental-laat-medewerkers-opdraaien-voor-kassaverschillen",
       "date": "2026-12-17T12:50:20+00:00",
@@ -46,15 +55,6 @@
       "summary": "De Statiegeld-app is sinds 3 december offline als gevolg van de hack bij Intersolve, zo bevestigt Verpact.",
       "matched": [
         "statiegeld"
-      ]
-    },
-    {
-      "title": "Zo scoren de landelijke formules in Kerstrapport 2026",
-      "link": "https://www.distrifood.nl/203028/zo-scoren-de-landelijke-formules-in-kerstrapport-2026",
-      "date": "2026-12-16T09:07:00+00:00",
-      "summary": "Dirk wint het YouGov Kerstrapport 2026 bij de landelijke formules, gevolgd door Plus en Lidl op de tweede en derde plaats. Alle achtergronden van het rapport bij de landelijke ketens op een rijtje.",
-      "matched": [
-        "keten"
       ]
     },
     {
@@ -82,24 +82,6 @@
       "summary": "De Inspectie Leefomgeving en Transport (ILT) eist €21 miljoen van Verpact vanwege getreuzel met het invoeren van de statiegeldloterij.",
       "matched": [
         "statiegeld"
-      ]
-    },
-    {
-      "title": "🎧 Distrifood Podcast: De piekende promodruk",
-      "link": "https://www.distrifood.nl/203060/%f0%9f%8e%a7-distrifood-podcast-de-piekende-promodruk",
-      "date": "2026-12-11T12:23:59+00:00",
-      "summary": "Het jaar 2024 was een topjaar voor nieuwe producten in de supermarkt. Maar wel tegen een prijs. De promodruk voor de top-20 succesvolste stayers bedroeg maar liefst 58,1 procent.",
-      "matched": [
-        "product"
-      ]
-    },
-    {
-      "title": "Diepvrieslevering Jumbo vertraagd door stroomstoring Raalte",
-      "link": "https://www.distrifood.nl/203073/diepvrieslevering-jumbo-vertraagd-door-stroomstoring-raalte",
-      "date": "2026-12-11T11:08:39+00:00",
-      "summary": "Door een grote stroomstoring in Raalte loopt de levering van diepvriesproducten bij Jumbo mogelijk vertraging op.",
-      "matched": [
-        "product"
       ]
     }
   ]
