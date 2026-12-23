@@ -1,15 +1,8 @@
 {
-  "generated": "2026-12-23T16:45:22.602008+00:00",
+  "generated": "2026-12-23T17:43:53.464252+00:00",
   "source": "https://www.bakingeurope.com/latest-news",
   "count": 8,
   "items": [
-    {
-      "title": "Baking Europe feature examines why cinnamon is so popular in baking",
-      "link": "https://www.bakingeurope.com/news/baking-europe-feature-examines-why-cinnamon-is-so-popular-in-baking",
-      "date": "2026-12-23T10:00:09.669000+00:00",
-      "summary": "A Baking Europe Winter feature by Charles Spence of the University of Oxford looks at why cinnamon is widely used in baking, from species to seasonality.",
-      "matched": []
-    },
     {
       "title": "Five consumer trends IFF identifies as shaping bakery in 2027",
       "link": "https://www.bakingeurope.com/news/five-consumer-trends-iff-identifies-as-shaping-bakery-in-2027",
@@ -57,6 +50,13 @@
       "link": "https://www.bakingeurope.com/news/european-commission-clears-puratos-acquisition-of-dawn-foods",
       "date": "2026-12-14T14:56:40.173000+00:00",
       "summary": "The European Commission has cleared Puratos Group's acquisition of Dawn Foods, finding the merger of the two bakery ingredients suppliers would have limited competition impact.",
+      "matched": []
+    },
+    {
+      "title": "Unite vows to resist compulsory driver redundancies at Hovis Bakeries",
+      "link": "https://www.bakingeurope.com/news/unite-vows-to-resist-compulsory-driver-redundancies-at-hovis-bakeries",
+      "date": "2026-12-14T09:51:29.036000+00:00",
+      "summary": "Unite says Hovis Bakeries has proposed cutting delivery driver roles from 360 to 200, putting around 160 jobs at risk across six UK sites.",
       "matched": []
     }
   ]
