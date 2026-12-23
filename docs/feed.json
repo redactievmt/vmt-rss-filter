@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-23T08:51:04.069702+00:00",
+  "generated": "2026-12-23T09:48:15.898483+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 12,
   "items": [
+    {
+      "title": "Fabrikanten kort: Calvé waarschuwt voor ongeschikte pindakaas",
+      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
+      "date": "2026-12-23T09:24:26+00:00",
+      "summary": "Calvé waarschuwt voor potten pindakaas met stukjes pinda, van 650 gram. Door een afwijking in smaak en textuur is deze niet geschikt voor consumptie.",
+      "matched": [
+        "fabrikant"
+      ]
+    },
     {
       "title": "Picnic krijgt met Migros sterke nieuwe inkooppartner",
       "link": "https://www.distrifood.nl/203859/picnic-krijgt-met-migros-sterke-nieuwe-inkooppartner",
@@ -19,15 +28,6 @@
       "summary": "Voedingsmiddelen met minder of geen suiker zijn in de supermarkt vaak duurder dan suikerhoudende varianten. Dat stelt de Consumentenbond na onderzoek naar 70 producten. De belangenvereniging roept op tot ander prijsbeleid.",
       "matched": [
         "product"
-      ]
-    },
-    {
-      "title": "Fabrikanten kort: Bod op Imperial Brands loopt verder op",
-      "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
-      "date": "2026-12-21T11:21:00+00:00",
-      "summary": "De overnamestrijd om tabaksfabrikant Imperial Brands is nog niet voorbij. Twee andere bedrijven hebben hun bod voor de derde keer verhoogd.",
-      "matched": [
-        "fabrikant"
       ]
     },
     {
