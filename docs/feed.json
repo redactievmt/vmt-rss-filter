@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-24T10:49:53.254065+00:00",
+  "generated": "2026-12-24T11:43:28.342598+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 10,
   "items": [
+    {
+      "title": "Carrefour in België dichtst bij huis, Albert Heijn verste weg",
+      "link": "https://www.distrifood.nl/203983/carrefour-in-belgie-dichtst-bij-huis-albert-heijn-verste-weg",
+      "date": "2026-12-24T11:10:29+00:00",
+      "summary": "Voor 24 procent van de Belgen is Carrefour de dichtstbijzijnde supermarktketen. Daarmee voert de Franse supermarktformule de lijst aan. Delhaize volgt op de tweede plaats met 20 procent.",
+      "matched": [
+        "keten"
+      ]
+    },
     {
       "title": "Britse boeren woedend over stuntactie kerstgroenten: 'Klap in gezicht'",
       "link": "https://www.distrifood.nl/203975/britse-boeren-woedend-over-prijzenoorlog-kerstgroenten-klap-in-het-gezicht",
@@ -19,15 +28,6 @@
       "summary": "Altria en Japan Tobacco hebben hun bod op Imperial Brands verder verhoogd. Dit zou het ultieme bod zijn van de twee tabaksfabrikanten op de Britse branchegenoot.",
       "matched": [
         "fabrikant"
-      ]
-    },
-    {
-      "title": "Picnic krijgt met Migros sterke nieuwe inkooppartner",
-      "link": "https://www.distrifood.nl/203859/picnic-krijgt-met-migros-sterke-nieuwe-inkooppartner",
-      "date": "2026-12-23T07:44:00+00:00",
-      "summary": "Het Zwitserse supermarktconcern Migros sluit zich aan bij inkoopverbond Everest.",
-      "matched": [
-        "inkoop"
       ]
     },
     {
