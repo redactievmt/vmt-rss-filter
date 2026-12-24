@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-24T08:01:33.469905+00:00",
+  "generated": "2026-12-24T08:52:20.529654+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "title": "Fabrikanten kort: 'Ultiem' miljardenbod op Imperial Brands",
@@ -22,12 +22,12 @@
       ]
     },
     {
-      "title": "Voeding zonder suiker vaak duurder, bond wil ander prijsbeleid",
-      "link": "https://www.distrifood.nl/203784/voeding-zonder-suiker-vaak-duurder-bond-wil-ander-prijsbeleid",
-      "date": "2026-12-22T09:58:31+00:00",
-      "summary": "Voedingsmiddelen met minder of geen suiker zijn in de supermarkt vaak duurder dan suikerhoudende varianten. Dat stelt de Consumentenbond na onderzoek naar 70 producten. De belangenvereniging roept op tot ander prijsbeleid.",
+      "title": "Statiegeld-app weer in de lucht na hack Intersolve",
+      "link": "https://www.distrifood.nl/203675/statiegeld-app-weer-in-de-lucht-na-hack-intersolve",
+      "date": "2026-12-18T09:25:41+00:00",
+      "summary": "De Statiegeld-app is weer in de lucht. De applicatie was twee weken offline als gevolg van de hack bij Intersolve.",
       "matched": [
-        "product"
+        "statiegeld"
       ]
     },
     {
@@ -73,15 +73,6 @@
       "summary": "Dirk en Nettorama zijn in het Kerstrapport van YouGov opnieuw de nummers één. Het verschil met de concurrentie is echter een stuk groter. Bij de landelijke ketens rukt Plus op naar de tweede plaats, terwijl bij de regionale formules Hoogvliet het podium betreedt.",
       "matched": [
         "keten"
-      ]
-    },
-    {
-      "title": "ILT eist €21 miljoen van Verpact om statiegeldloterij",
-      "link": "https://www.distrifood.nl/203090/ilt-eist-e21-miljoen-van-verpact-om-statiegeldloterij",
-      "date": "2026-12-14T09:52:56+00:00",
-      "summary": "De Inspectie Leefomgeving en Transport (ILT) eist €21 miljoen van Verpact vanwege getreuzel met het invoeren van de statiegeldloterij.",
-      "matched": [
-        "statiegeld"
       ]
     }
   ]
