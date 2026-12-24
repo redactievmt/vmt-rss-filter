@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-24T09:48:50.414382+00:00",
+  "generated": "2026-12-24T10:49:53.254065+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 8,
+  "count": 10,
   "items": [
+    {
+      "title": "Britse boeren woedend over stuntactie kerstgroenten: 'Klap in gezicht'",
+      "link": "https://www.distrifood.nl/203975/britse-boeren-woedend-over-prijzenoorlog-kerstgroenten-klap-in-het-gezicht",
+      "date": "2026-12-24T10:05:56+00:00",
+      "summary": "Britse boeren zijn woedend over de kerstgroenten die Aldi, Lidl en Morrisons voor 1 penny per zak verkopen. De drie ketens laten naar eigen zeggen de leveranciers niet voor de prijsstunt opdraaien, maar boeren zien het als een schadelijke actie in normaal gesproken de drukste tijd van het jaar.",
+      "matched": [
+        "keten"
+      ]
+    },
     {
       "title": "Fabrikanten kort: 'Ultiem' miljardenbod op Imperial Brands",
       "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
@@ -19,6 +28,15 @@
       "summary": "Het Zwitserse supermarktconcern Migros sluit zich aan bij inkoopverbond Everest.",
       "matched": [
         "inkoop"
+      ]
+    },
+    {
+      "title": "Britse kerstgroenten voor 1 penny: Lidl, Aldi en Morrisons breken record",
+      "link": "https://www.distrifood.nl/203681/britse-kerstgroenten-voor-1-penny-lidl-aldi-en-morrisons-breken-record",
+      "date": "2026-12-18T09:40:41+00:00",
+      "summary": "De Britse prijzenoorlog om kerstgroenten heeft donderdag een nieuw diepterecord bereikt. Aldi, Lidl en Morrisons verkopen spruiten, wortelen, pastinaken en koolraap nu voor 1 penny (ongeveer € 0,01) per zak, meldt The Grocer. Daarmee duikt de prijs onder die van vorig jaar december, toen de drie ketens de groenten verkochten voor 5 pence.",
+      "matched": [
+        "keten"
       ]
     },
     {
