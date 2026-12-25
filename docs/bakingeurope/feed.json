@@ -1,8 +1,15 @@
 {
-  "generated": "2026-12-25T05:51:18.816129+00:00",
+  "generated": "2026-12-25T06:59:01.992781+00:00",
   "source": "https://www.bakingeurope.com/latest-news",
   "count": 7,
   "items": [
+    {
+      "title": "Season's greetings from Baking Europe!",
+      "link": "https://www.bakingeurope.com/news/season-s-greetings-from-baking-europe",
+      "date": "2026-12-25T06:00:16.256000+00:00",
+      "summary": "Season's greetings from the Baking Europe team. We wish you a joyful festive season!",
+      "matched": []
+    },
     {
       "title": "Baking Europe feature examines why cinnamon is so popular in baking",
       "link": "https://www.bakingeurope.com/news/baking-europe-feature-examines-why-cinnamon-is-so-popular-in-baking",
@@ -43,13 +50,6 @@
       "link": "https://www.bakingeurope.com/news/biscuiterie-agenaise-secures-200-000-for-new-astaffort-factory",
       "date": "2026-12-16T11:55:29.130000+00:00",
       "summary": "Biscuiterie Agenaise has secured €200,000 from Nouvelle-Aquitaine to modernise equipment as the French unleavened bread and biscuit producer moves production to Astaffort.",
-      "matched": []
-    },
-    {
-      "title": "FDF and BRC publish updated guidance on evidence needed for 'free-from' allergen claims",
-      "link": "https://www.bakingeurope.com/news/fdf-and-brc-publish-updated-guidance-on-evidence-needed-for-free-from-allergen-claims",
-      "date": "2026-12-15T10:54:50.673000+00:00",
-      "summary": "FDF and BRC guidance for UK businesses sets out the risk assessment, supplier controls, testing and wording needed to substantiate 'free-from' allergen claims, including gluten-free.",
       "matched": []
     }
   ]
