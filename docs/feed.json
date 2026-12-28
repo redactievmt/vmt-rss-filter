@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-28T13:59:37.462869+00:00",
+  "generated": "2026-12-28T14:50:13.066344+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
-  "count": 11,
+  "count": 13,
   "items": [
     {
       "title": "Waterbelasting treft voedingsindustrie: 'Boodschappen nog duurder'",
@@ -35,6 +35,24 @@
       "link": "https://www.distrifood.nl/203975/britse-boeren-woedend-over-prijzenoorlog-kerstgroenten-klap-in-het-gezicht",
       "date": "2026-12-24T10:05:56+00:00",
       "summary": "Britse boeren zijn woedend over de kerstgroenten die Aldi, Lidl en Morrisons voor 1 penny per zak verkopen. De drie ketens laten naar eigen zeggen de leveranciers niet voor de prijsstunt opdraaien, maar boeren zien het als een schadelijke actie in normaal gesproken de drukste tijd van het jaar.",
+      "matched": [
+        "keten"
+      ]
+    },
+    {
+      "title": "De watercategorie is relevanter dan ooit",
+      "link": "https://www.distrifood.nl/202814/de-watercategorie-is-relevanter-dan-ooit",
+      "date": "2026-12-23T14:50:01+00:00",
+      "summary": "Met innovatie en duurzaamheid als pijlers bouwt Spadel succesvol aan de toekomst. De marktleider wil consumenten blijven inspireren om voor water te kiezen en werkt samen met retailers aan optimale beschikbaarheid.",
+      "matched": [
+        "duurzaamheid"
+      ]
+    },
+    {
+      "title": "AH-dc'ers 'tussen hoop en vrees' door schrappen zondagavonddienst",
+      "link": "https://www.distrifood.nl/203725/ah-medewerkers-in-dc-tussen-hoop-en-vrees-door-schrappen-zondagdienst",
+      "date": "2026-12-21T09:42:52+00:00",
+      "summary": "Medewerkers van het AH-dc in Geldermalsen weten ruim twee maanden na de aankondiging nog altijd niet of de zondagavonddienst verdwijnt. Volgens hen kan het ze honderden euro's schelen, maar laat de supermarktketen weinig van zich horen. 'Je wordt behandeld als een cijfer in plaats van als een mens.'",
       "matched": [
         "keten"
       ]
