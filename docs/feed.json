@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-31T10:46:14.445365+00:00",
+  "generated": "2026-12-31T11:41:29.667658+00:00",
   "source": "https://www.distrifood.nl/rss.xml",
   "count": 11,
   "items": [
+    {
+      "title": "Spar blij met nieuwe buurtformule: 'Optimaliseren en uitrollen'",
+      "link": "https://www.distrifood.nl/203909/spar-blij-met-nieuwe-buurtformule-optimaliseren-en-uitrollen",
+      "date": "2026-12-31T11:31:00+00:00",
+      "summary": "Spar is tevreden met de nieuwe buurtformule. De keten optimaliseert het concept en gaat dat geleidelijk uitrollen.",
+      "matched": [
+        "keten"
+      ]
+    },
     {
       "title": "Fabrikanten kort: Zwanenberg in beroep tegen ACM-besluit Unox",
       "link": "https://www.distrifood.nl/202740/fabrikanten-kort-kersttruck-coca-cola-keert-terug-naar-nederland",
@@ -91,15 +100,6 @@
       "summary": "De Statiegeld-app is sinds 3 december offline als gevolg van de hack bij Intersolve, zo bevestigt Verpact.",
       "matched": [
         "statiegeld"
-      ]
-    },
-    {
-      "title": "FNV sleept uitzendbureau Albert Heijn-dc's voor rechter",
-      "link": "https://www.distrifood.nl/203203/fnv-sleept-ah-voor-rechter-om-wegstrepen-uren-na-cyberaanval",
-      "date": "2026-12-16T08:03:00+00:00",
-      "summary": "UPDATE - Vakbond FNV start een rechtszaak tegen uitzendbureau Otto over uren die niet zouden zijn uitbetaald aan medewerkers die via Otto werkzaam zijn in Albert Heijn-dc's. Dit als gevolg van de recente cyberaanval op de supermarktketen.",
-      "matched": [
-        "keten"
       ]
     }
   ]
