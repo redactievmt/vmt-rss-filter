@@ -1,22 +1,8 @@
 {
-  "generated": "2027-01-01T14:47:38.528551+00:00",
+  "generated": "2027-01-01T15:45:24.400454+00:00",
   "source": "https://www.bakingeurope.com/latest-news",
   "count": 7,
   "items": [
-    {
-      "title": "Happy New Year from Baking Europe!",
-      "link": "https://www.bakingeurope.com/news/happy-new-year-from-baking-europe",
-      "date": "2027-01-01T06:00:14.299000+00:00",
-      "summary": "As we welcome in the New Year, we’d like to thank our readers, contributors and collaborators for your continued trust and support.",
-      "matched": []
-    },
-    {
-      "title": "From category mash-ups to fibre-enriched products: Baking Europe’s 2026 top product launches",
-      "link": "https://www.bakingeurope.com/news/from-category-mash-ups-to-fibre-enriched-products-baking-europe-s-2026-s-top-product-launches",
-      "date": "2026-12-31T06:00:09+00:00",
-      "summary": "Read on to discover the top ten most-read product launches featured on Baking Europe throughout the year.",
-      "matched": []
-    },
     {
       "title": "FMCG Gurus finds 61% of consumers view emulsifiers negatively on bread labels",
       "link": "https://www.bakingeurope.com/news/fmcg-gurus-finds-61-of-consumers-view-emulsifiers-negatively-on-bread-labels",
@@ -50,6 +36,20 @@
       "link": "https://www.bakingeurope.com/news/eurofir-outlines-the-ingredient-data-bakers-need-before-approving-a-substitute",
       "date": "2026-12-18T10:00:10.713000+00:00",
       "summary": "EuroFIR's Dr Sian Astley explains why bakers need standardised, documented ingredient data to assess substitutions, reformulation and sugar reduction, in an article for BEIM 26.",
+      "matched": []
+    },
+    {
+      "title": "Fischer Brot invests €20m to expand Kaiser roll production at Linz-Pichling site",
+      "link": "https://www.bakingeurope.com/news/fischer-brot-invests-20m-to-expand-kaiser-roll-production-at-linz-pichling-site",
+      "date": "2026-12-17T09:37:40.682000+00:00",
+      "summary": "Austrian industrial bakery Fischer Brot has announced a €20 million investment into a new production facility for Kaiser roll cubes and breadcrumbs at its Linz-Pichling site.",
+      "matched": []
+    },
+    {
+      "title": "Baking Europe: 2026 in review",
+      "link": "https://www.bakingeurope.com/news/baking-europe-2026-in-review",
+      "date": "2026-12-17T09:37:02.389000+00:00",
+      "summary": "Baking Europe reviews 2026, from faba beans and food defence to packaging rules and ingredient markets, drawing on four editions and our annual BEIM report.",
       "matched": []
     }
   ]
